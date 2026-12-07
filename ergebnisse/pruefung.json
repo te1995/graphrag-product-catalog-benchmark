@@ -1,0 +1,254 @@
+{
+ "a_opus55": {
+  "V8": {
+   "n": 120,
+   "gemessen_enthaltung": 105,
+   "frage_abgefangen": 105,
+   "streng_abgefangen": 120,
+   "gemessen_richtig": 15,
+   "frage_richtig": 15
+  },
+  "V20": {
+   "n": 120,
+   "gemessen_richtig": 38,
+   "frage_richtig": 38,
+   "streng_abgefangen": 115,
+   "gemessen_enthaltung": 82,
+   "frage_abgefangen": 82,
+   "streng_richtig": 5
+  },
+  "G1": {
+   "n": 120,
+   "gemessen_enthaltung": 48,
+   "frage_abgefangen": 48,
+   "streng_abgefangen": 97,
+   "gemessen_richtig": 72,
+   "frage_richtig": 72,
+   "streng_richtig": 23
+  },
+  "G2": {
+   "n": 120,
+   "gemessen_richtig": 119,
+   "frage_richtig": 119,
+   "streng_richtig": 119,
+   "gemessen_enthaltung": 1,
+   "frage_abgefangen": 1,
+   "streng_abgefangen": 1
+  },
+  "G2o": {
+   "n": 120,
+   "gemessen_richtig": 119,
+   "frage_richtig": 119,
+   "streng_richtig": 119,
+   "gemessen_enthaltung": 1,
+   "frage_abgefangen": 1,
+   "streng_abgefangen": 1
+  }
+ },
+ "a_haiku55": {
+  "V8": {
+   "n": 120,
+   "gemessen_enthaltung": 105,
+   "frage_abgefangen": 105,
+   "streng_abgefangen": 120,
+   "gemessen_richtig": 15,
+   "frage_richtig": 15
+  },
+  "V20": {
+   "n": 120,
+   "gemessen_enthaltung": 82,
+   "frage_abgefangen": 82,
+   "streng_abgefangen": 115,
+   "gemessen_richtig": 38,
+   "frage_richtig": 38,
+   "streng_richtig": 5
+  },
+  "G1": {
+   "n": 120,
+   "gemessen_richtig": 70,
+   "frage_richtig": 70,
+   "streng_richtig": 23,
+   "gemessen_enthaltung": 50,
+   "frage_abgefangen": 48,
+   "streng_abgefangen": 97,
+   "frage_enthaltung": 2
+  },
+  "G2": {
+   "n": 120,
+   "gemessen_richtig": 119,
+   "frage_richtig": 119,
+   "streng_richtig": 119,
+   "gemessen_enthaltung": 1,
+   "frage_abgefangen": 1,
+   "streng_abgefangen": 1
+  },
+  "G2o": {
+   "n": 120,
+   "gemessen_richtig": 119,
+   "frage_richtig": 119,
+   "streng_richtig": 119,
+   "gemessen_enthaltung": 1,
+   "frage_abgefangen": 1,
+   "streng_abgefangen": 1
+  }
+ },
+ "a_27bd": {
+  "V8": {
+   "n": 120,
+   "gemessen_enthaltung": 105,
+   "frage_abgefangen": 105,
+   "streng_abgefangen": 120,
+   "gemessen_richtig": 15,
+   "frage_richtig": 15
+  },
+  "V20": {
+   "n": 120,
+   "gemessen_richtig": 39,
+   "frage_richtig": 38,
+   "streng_abgefangen": 115,
+   "gemessen_enthaltung": 80,
+   "frage_abgefangen": 82,
+   "streng_richtig": 5,
+   "gemessen_falsch": 1
+  },
+  "G1": {
+   "n": 120,
+   "gemessen_richtig": 72,
+   "frage_richtig": 72,
+   "streng_abgefangen": 97,
+   "gemessen_enthaltung": 48,
+   "frage_abgefangen": 48,
+   "streng_richtig": 23
+  },
+  "G2": {
+   "n": 120,
+   "gemessen_richtig": 118,
+   "frage_richtig": 118,
+   "streng_richtig": 118,
+   "gemessen_falsch": 1,
+   "frage_falsch": 1,
+   "streng_falsch": 1,
+   "gemessen_enthaltung": 1,
+   "frage_abgefangen": 1,
+   "streng_abgefangen": 1
+  },
+  "G2o": {
+   "n": 120,
+   "gemessen_richtig": 119,
+   "frage_richtig": 119,
+   "streng_richtig": 119,
+   "gemessen_enthaltung": 1,
+   "frage_abgefangen": 1,
+   "streng_abgefangen": 1
+  }
+ },
+ "a_9b": {
+  "V8": {
+   "n": 120,
+   "gemessen_richtig": 30,
+   "frage_abgefangen": 105,
+   "streng_abgefangen": 120,
+   "gemessen_falsch": 90,
+   "frage_falsch": 8,
+   "frage_richtig": 7
+  },
+  "V20": {
+   "n": 120,
+   "gemessen_richtig": 28,
+   "frage_richtig": 11,
+   "streng_abgefangen": 115,
+   "gemessen_falsch": 92,
+   "frage_abgefangen": 82,
+   "frage_falsch": 27,
+   "streng_falsch": 4,
+   "streng_richtig": 1
+  },
+  "G1": {
+   "n": 120,
+   "gemessen_richtig": 45,
+   "frage_richtig": 29,
+   "streng_abgefangen": 97,
+   "gemessen_falsch": 75,
+   "frage_abgefangen": 48,
+   "streng_richtig": 11,
+   "frage_falsch": 43,
+   "streng_falsch": 12
+  },
+  "G2": {
+   "n": 120,
+   "gemessen_richtig": 44,
+   "frage_richtig": 43,
+   "streng_richtig": 43,
+   "gemessen_falsch": 76,
+   "frage_falsch": 76,
+   "streng_falsch": 76,
+   "frage_abgefangen": 1,
+   "streng_abgefangen": 1
+  },
+  "G2o": {
+   "n": 120,
+   "gemessen_richtig": 85,
+   "frage_richtig": 84,
+   "streng_richtig": 84,
+   "gemessen_falsch": 35,
+   "frage_falsch": 35,
+   "streng_falsch": 35,
+   "frage_abgefangen": 1,
+   "streng_abgefangen": 1
+  }
+ },
+ "a_4b": {
+  "V8": {
+   "n": 120,
+   "gemessen_richtig": 20,
+   "frage_abgefangen": 105,
+   "streng_abgefangen": 120,
+   "gemessen_falsch": 100,
+   "frage_falsch": 12,
+   "frage_richtig": 3
+  },
+  "V20": {
+   "n": 120,
+   "gemessen_richtig": 24,
+   "frage_richtig": 12,
+   "streng_abgefangen": 115,
+   "gemessen_falsch": 96,
+   "frage_abgefangen": 82,
+   "frage_falsch": 26,
+   "streng_falsch": 5
+  },
+  "G1": {
+   "n": 120,
+   "gemessen_richtig": 37,
+   "frage_richtig": 28,
+   "streng_abgefangen": 97,
+   "gemessen_falsch": 83,
+   "frage_abgefangen": 48,
+   "frage_falsch": 44,
+   "streng_falsch": 13,
+   "streng_richtig": 10
+  },
+  "G2": {
+   "n": 120,
+   "gemessen_richtig": 33,
+   "frage_richtig": 33,
+   "streng_richtig": 33,
+   "gemessen_falsch": 87,
+   "frage_falsch": 86,
+   "streng_falsch": 86,
+   "frage_abgefangen": 1,
+   "streng_abgefangen": 1
+  },
+  "G2o": {
+   "n": 120,
+   "gemessen_richtig": 75,
+   "frage_richtig": 74,
+   "streng_richtig": 74,
+   "gemessen_falsch": 45,
+   "frage_falsch": 45,
+   "streng_falsch": 45,
+   "frage_abgefangen": 1,
+   "streng_abgefangen": 1
+  }
+ }
+}

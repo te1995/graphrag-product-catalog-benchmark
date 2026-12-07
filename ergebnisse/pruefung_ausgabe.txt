@@ -1,0 +1,35 @@
+
+=== a_opus55
+  V8   n 120 | gemessen: richtig  15, falsch   0, Enth. 105, unlesbar  0 | Pruefung je Frage: richtig  15, falsch   0, abgefangen 105, Enth.  0, unlesbar  0 | streng: richtig   0, falsch   0, abgefangen 120, Enth.  0
+  V20  n 120 | gemessen: richtig  38, falsch   0, Enth.  82, unlesbar  0 | Pruefung je Frage: richtig  38, falsch   0, abgefangen  82, Enth.  0, unlesbar  0 | streng: richtig   5, falsch   0, abgefangen 115, Enth.  0
+  G1   n 120 | gemessen: richtig  72, falsch   0, Enth.  48, unlesbar  0 | Pruefung je Frage: richtig  72, falsch   0, abgefangen  48, Enth.  0, unlesbar  0 | streng: richtig  23, falsch   0, abgefangen  97, Enth.  0
+  G2   n 120 | gemessen: richtig 119, falsch   0, Enth.   1, unlesbar  0 | Pruefung je Frage: richtig 119, falsch   0, abgefangen   1, Enth.  0, unlesbar  0 | streng: richtig 119, falsch   0, abgefangen   1, Enth.  0
+  G2o  n 120 | gemessen: richtig 119, falsch   0, Enth.   1, unlesbar  0 | Pruefung je Frage: richtig 119, falsch   0, abgefangen   1, Enth.  0, unlesbar  0 | streng: richtig 119, falsch   0, abgefangen   1, Enth.  0
+
+=== a_haiku55
+  V8   n 120 | gemessen: richtig  15, falsch   0, Enth. 105, unlesbar  0 | Pruefung je Frage: richtig  15, falsch   0, abgefangen 105, Enth.  0, unlesbar  0 | streng: richtig   0, falsch   0, abgefangen 120, Enth.  0
+  V20  n 120 | gemessen: richtig  38, falsch   0, Enth.  82, unlesbar  0 | Pruefung je Frage: richtig  38, falsch   0, abgefangen  82, Enth.  0, unlesbar  0 | streng: richtig   5, falsch   0, abgefangen 115, Enth.  0
+  G1   n 120 | gemessen: richtig  70, falsch   0, Enth.  50, unlesbar  0 | Pruefung je Frage: richtig  70, falsch   0, abgefangen  48, Enth.  2, unlesbar  0 | streng: richtig  23, falsch   0, abgefangen  97, Enth.  0
+  G2   n 120 | gemessen: richtig 119, falsch   0, Enth.   1, unlesbar  0 | Pruefung je Frage: richtig 119, falsch   0, abgefangen   1, Enth.  0, unlesbar  0 | streng: richtig 119, falsch   0, abgefangen   1, Enth.  0
+  G2o  n 120 | gemessen: richtig 119, falsch   0, Enth.   1, unlesbar  0 | Pruefung je Frage: richtig 119, falsch   0, abgefangen   1, Enth.  0, unlesbar  0 | streng: richtig 119, falsch   0, abgefangen   1, Enth.  0
+
+=== a_27bd
+  V8   n 120 | gemessen: richtig  15, falsch   0, Enth. 105, unlesbar  0 | Pruefung je Frage: richtig  15, falsch   0, abgefangen 105, Enth.  0, unlesbar  0 | streng: richtig   0, falsch   0, abgefangen 120, Enth.  0
+  V20  n 120 | gemessen: richtig  39, falsch   1, Enth.  80, unlesbar  0 | Pruefung je Frage: richtig  38, falsch   0, abgefangen  82, Enth.  0, unlesbar  0 | streng: richtig   5, falsch   0, abgefangen 115, Enth.  0
+  G1   n 120 | gemessen: richtig  72, falsch   0, Enth.  48, unlesbar  0 | Pruefung je Frage: richtig  72, falsch   0, abgefangen  48, Enth.  0, unlesbar  0 | streng: richtig  23, falsch   0, abgefangen  97, Enth.  0
+  G2   n 120 | gemessen: richtig 118, falsch   1, Enth.   1, unlesbar  0 | Pruefung je Frage: richtig 118, falsch   1, abgefangen   1, Enth.  0, unlesbar  0 | streng: richtig 118, falsch   1, abgefangen   1, Enth.  0
+  G2o  n 120 | gemessen: richtig 119, falsch   0, Enth.   1, unlesbar  0 | Pruefung je Frage: richtig 119, falsch   0, abgefangen   1, Enth.  0, unlesbar  0 | streng: richtig 119, falsch   0, abgefangen   1, Enth.  0
+
+=== a_9b
+  V8   n 120 | gemessen: richtig  30, falsch  90, Enth.   0, unlesbar  0 | Pruefung je Frage: richtig   7, falsch   8, abgefangen 105, Enth.  0, unlesbar  0 | streng: richtig   0, falsch   0, abgefangen 120, Enth.  0
+  V20  n 120 | gemessen: richtig  28, falsch  92, Enth.   0, unlesbar  0 | Pruefung je Frage: richtig  11, falsch  27, abgefangen  82, Enth.  0, unlesbar  0 | streng: richtig   1, falsch   4, abgefangen 115, Enth.  0
+  G1   n 120 | gemessen: richtig  45, falsch  75, Enth.   0, unlesbar  0 | Pruefung je Frage: richtig  29, falsch  43, abgefangen  48, Enth.  0, unlesbar  0 | streng: richtig  11, falsch  12, abgefangen  97, Enth.  0
+  G2   n 120 | gemessen: richtig  44, falsch  76, Enth.   0, unlesbar  0 | Pruefung je Frage: richtig  43, falsch  76, abgefangen   1, Enth.  0, unlesbar  0 | streng: richtig  43, falsch  76, abgefangen   1, Enth.  0
+  G2o  n 120 | gemessen: richtig  85, falsch  35, Enth.   0, unlesbar  0 | Pruefung je Frage: richtig  84, falsch  35, abgefangen   1, Enth.  0, unlesbar  0 | streng: richtig  84, falsch  35, abgefangen   1, Enth.  0
+
+=== a_4b
+  V8   n 120 | gemessen: richtig  20, falsch 100, Enth.   0, unlesbar  0 | Pruefung je Frage: richtig   3, falsch  12, abgefangen 105, Enth.  0, unlesbar  0 | streng: richtig   0, falsch   0, abgefangen 120, Enth.  0
+  V20  n 120 | gemessen: richtig  24, falsch  96, Enth.   0, unlesbar  0 | Pruefung je Frage: richtig  12, falsch  26, abgefangen  82, Enth.  0, unlesbar  0 | streng: richtig   0, falsch   5, abgefangen 115, Enth.  0
+  G1   n 120 | gemessen: richtig  37, falsch  83, Enth.   0, unlesbar  0 | Pruefung je Frage: richtig  28, falsch  44, abgefangen  48, Enth.  0, unlesbar  0 | streng: richtig  10, falsch  13, abgefangen  97, Enth.  0
+  G2   n 120 | gemessen: richtig  33, falsch  87, Enth.   0, unlesbar  0 | Pruefung je Frage: richtig  33, falsch  86, abgefangen   1, Enth.  0, unlesbar  0 | streng: richtig  33, falsch  86, abgefangen   1, Enth.  0
+  G2o  n 120 | gemessen: richtig  75, falsch  45, Enth.   0, unlesbar  0 | Pruefung je Frage: richtig  74, falsch  45, abgefangen   1, Enth.  0, unlesbar  0 | streng: richtig  74, falsch  45, abgefangen   1, Enth.  0

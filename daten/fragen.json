@@ -1,0 +1,2202 @@
+[
+ {
+  "id": "T1-01",
+  "typ": "T1",
+  "artikel": "V-LI-WSAN",
+  "mit_nummer": true,
+  "frage": "Von welchem Lieferanten beziehen wir Artikel V-LI-WSAN?",
+  "antwort": [
+   "Voltaris Werksvertretung Bayern"
+  ],
+  "noetig": [
+   "V-LI-WSAN"
+  ]
+ },
+ {
+  "id": "T1-02",
+  "typ": "T1",
+  "artikel": "V-FI440300",
+  "mit_nummer": false,
+  "frage": "Von welchem Lieferanten beziehen wir den Artikel „FI-Schutzschalter 40 A, 300 mA, 4-polig, Typ A“ von Voltaris?",
+  "antwort": [
+   "Elektro-Kontor Süd GmbH"
+  ],
+  "noetig": [
+   "V-FI440300"
+  ]
+ },
+ {
+  "id": "T1-03",
+  "typ": "T1",
+  "artikel": "V-LS1C13",
+  "mit_nummer": true,
+  "frage": "Von welchem Lieferanten beziehen wir Artikel V-LS1C13?",
+  "antwort": [
+   "Elektro-Kontor Süd GmbH"
+  ],
+  "noetig": [
+   "V-LS1C13"
+  ]
+ },
+ {
+  "id": "T1-04",
+  "typ": "T1",
+  "artikel": "E-LP3030-40",
+  "mit_nummer": false,
+  "frage": "Von welchem Lieferanten beziehen wir den Artikel „LED-Einlegeleuchte 30x30 cm 18 W Lichtfarbe 40“ von Elmeka?",
+  "antwort": [
+   "Lichtwerk Handels GmbH"
+  ],
+  "noetig": [
+   "E-LP3030-40"
+  ]
+ },
+ {
+  "id": "T1-05",
+  "typ": "T1",
+  "artikel": "V-LS3C25",
+  "mit_nummer": true,
+  "frage": "Von welchem Lieferanten beziehen wir Artikel V-LS3C25?",
+  "antwort": [
+   "Elektro-Kontor Süd GmbH"
+  ],
+  "noetig": [
+   "V-LS3C25"
+  ]
+ },
+ {
+  "id": "T1-06",
+  "typ": "T1",
+  "artikel": "N-FJ-SDRW",
+  "mit_nummer": false,
+  "frage": "Von welchem Lieferanten beziehen wir den Artikel „Socket Schuko UP, Serie Fjord, reinweiß“ von Nordkap?",
+  "antwort": [
+   "Nordkap Industrievertretung KG"
+  ],
+  "noetig": [
+   "N-FJ-SDRW"
+  ]
+ },
+ {
+  "id": "T1-07",
+  "typ": "T1",
+  "artikel": "N-LS1B16",
+  "mit_nummer": true,
+  "frage": "Von welchem Lieferanten beziehen wir Artikel N-LS1B16?",
+  "antwort": [
+   "Elektro-Kontor Süd GmbH"
+  ],
+  "noetig": [
+   "N-LS1B16"
+  ]
+ },
+ {
+  "id": "T1-08",
+  "typ": "T1",
+  "artikel": "N-LS1B10",
+  "mit_nummer": false,
+  "frage": "Von welchem Lieferanten beziehen wir den Artikel „MCB B 10A 1-pol 6kA“ von Nordkap?",
+  "antwort": [
+   "Elektro-Kontor Süd GmbH"
+  ],
+  "noetig": [
+   "N-LS1B10"
+  ]
+ },
+ {
+  "id": "T1-09",
+  "typ": "T1",
+  "artikel": "N-LS3C16",
+  "mit_nummer": true,
+  "frage": "Von welchem Lieferanten beziehen wir Artikel N-LS3C16?",
+  "antwort": [
+   "Elektro-Kontor Süd GmbH"
+  ],
+  "noetig": [
+   "N-LS3C16"
+  ]
+ },
+ {
+  "id": "T1-10",
+  "typ": "T1",
+  "artikel": "E-LS3C25-2",
+  "mit_nummer": false,
+  "frage": "Von welchem Lieferanten beziehen wir den Artikel „Sicherungsautomat 25 A, Charakteristik C, 3P, Generation 2“ von Elmeka?",
+  "antwort": [
+   "Elmeka Vertrieb Deutschland GmbH"
+  ],
+  "noetig": [
+   "E-LS3C25-2"
+  ]
+ },
+ {
+  "id": "T1-11",
+  "typ": "T1",
+  "artikel": "N-KK3030G",
+  "mit_nummer": true,
+  "frage": "Von welchem Lieferanten beziehen wir Artikel N-KK3030G?",
+  "antwort": [
+   "Nordkap Industrievertretung KG"
+  ],
+  "noetig": [
+   "N-KK3030G"
+  ]
+ },
+ {
+  "id": "T1-12",
+  "typ": "T1",
+  "artikel": "N-FI263300",
+  "mit_nummer": false,
+  "frage": "Von welchem Lieferanten beziehen wir den Artikel „RCCB 2-pol 63A 300mA A“ von Nordkap?",
+  "antwort": [
+   "Elektro-Kontor Süd GmbH"
+  ],
+  "noetig": [
+   "N-FI263300"
+  ]
+ },
+ {
+  "id": "T1-13",
+  "typ": "T1",
+  "artikel": "V-LP3012-30",
+  "mit_nummer": true,
+  "frage": "Von welchem Lieferanten beziehen wir Artikel V-LP3012-30?",
+  "antwort": [
+   "Lichtwerk Handels GmbH"
+  ],
+  "noetig": [
+   "V-LP3012-30"
+  ]
+ },
+ {
+  "id": "T1-14",
+  "typ": "T1",
+  "artikel": "V-FI225030",
+  "mit_nummer": false,
+  "frage": "Von welchem Lieferanten beziehen wir den Artikel „FI-Schutzschalter 25 A, 30 mA, 2-polig, Typ A“ von Voltaris?",
+  "antwort": [
+   "Elektro-Kontor Süd GmbH"
+  ],
+  "noetig": [
+   "V-FI225030"
+  ]
+ },
+ {
+  "id": "T1-15",
+  "typ": "T1",
+  "artikel": "N-KK2020W",
+  "mit_nummer": true,
+  "frage": "Von welchem Lieferanten beziehen wir Artikel N-KK2020W?",
+  "antwort": [
+   "Nordkap Industrievertretung KG"
+  ],
+  "noetig": [
+   "N-KK2020W"
+  ]
+ },
+ {
+  "id": "T1-16",
+  "typ": "T1",
+  "artikel": "E-LS3C32",
+  "mit_nummer": false,
+  "frage": "Von welchem Lieferanten beziehen wir den Artikel „Sicherungsautomat 32 A, Charakteristik C, 3P“ von Elmeka?",
+  "antwort": [
+   "Elmeka Vertrieb Deutschland GmbH"
+  ],
+  "noetig": [
+   "E-LS3C32"
+  ]
+ },
+ {
+  "id": "T1-17",
+  "typ": "T1",
+  "artikel": "N-LP3012-30",
+  "mit_nummer": true,
+  "frage": "Von welchem Lieferanten beziehen wir Artikel N-LP3012-30?",
+  "antwort": [
+   "Nordkap Industrievertretung KG"
+  ],
+  "noetig": [
+   "N-LP3012-30"
+  ]
+ },
+ {
+  "id": "T1-18",
+  "typ": "T1",
+  "artikel": "V-FI463300-2",
+  "mit_nummer": false,
+  "frage": "Von welchem Lieferanten beziehen wir den Artikel „FI-Schutzschalter 63 A, 300 mA, 4-polig, Typ A, Generation 2“ von Voltaris?",
+  "antwort": [
+   "Elektro-Kontor Süd GmbH"
+  ],
+  "noetig": [
+   "V-FI463300-2"
+  ]
+ },
+ {
+  "id": "T1-19",
+  "typ": "T1",
+  "artikel": "E-PU-TAAL",
+  "mit_nummer": true,
+  "frage": "Von welchem Lieferanten beziehen wir Artikel E-PU-TAAL?",
+  "antwort": [
+   "Elmeka Vertrieb Deutschland GmbH"
+  ],
+  "noetig": [
+   "E-PU-TAAL"
+  ]
+ },
+ {
+  "id": "T1-20",
+  "typ": "T1",
+  "artikel": "V-LI-SDRW",
+  "mit_nummer": false,
+  "frage": "Von welchem Lieferanten beziehen wir den Artikel „Schukosteckdose UP, Serie Linea, reinweiß“ von Voltaris?",
+  "antwort": [
+   "Voltaris Werksvertretung Bayern"
+  ],
+  "noetig": [
+   "V-LI-SDRW"
+  ]
+ },
+ {
+  "id": "T1-21",
+  "typ": "T1",
+  "artikel": "V-LS1C25",
+  "mit_nummer": true,
+  "frage": "Von welchem Lieferanten beziehen wir Artikel V-LS1C25?",
+  "antwort": [
+   "Elektro-Kontor Süd GmbH"
+  ],
+  "noetig": [
+   "V-LS1C25"
+  ]
+ },
+ {
+  "id": "T1-22",
+  "typ": "T1",
+  "artikel": "N-FI225030",
+  "mit_nummer": false,
+  "frage": "Von welchem Lieferanten beziehen wir den Artikel „RCCB 2-pol 25A 30mA A“ von Nordkap?",
+  "antwort": [
+   "Elektro-Kontor Süd GmbH"
+  ],
+  "noetig": [
+   "N-FI225030"
+  ]
+ },
+ {
+  "id": "T1-23",
+  "typ": "T1",
+  "artikel": "V-LS3B10-2",
+  "mit_nummer": true,
+  "frage": "Von welchem Lieferanten beziehen wir Artikel V-LS3B10-2?",
+  "antwort": [
+   "Elektro-Kontor Süd GmbH"
+  ],
+  "noetig": [
+   "V-LS3B10-2"
+  ]
+ },
+ {
+  "id": "T1-24",
+  "typ": "T1",
+  "artikel": "E-FI225030",
+  "mit_nummer": false,
+  "frage": "Von welchem Lieferanten beziehen wir den Artikel „Fehlerstromschutzschalter 25/0,03 A 2P Typ A“ von Elmeka?",
+  "antwort": [
+   "Elmeka Vertrieb Deutschland GmbH"
+  ],
+  "noetig": [
+   "E-FI225030"
+  ]
+ },
+ {
+  "id": "T1-25",
+  "typ": "T1",
+  "artikel": "N-FI225300",
+  "mit_nummer": true,
+  "frage": "Von welchem Lieferanten beziehen wir Artikel N-FI225300?",
+  "antwort": [
+   "Elektro-Kontor Süd GmbH"
+  ],
+  "noetig": [
+   "N-FI225300"
+  ]
+ },
+ {
+  "id": "T1-26",
+  "typ": "T1",
+  "artikel": "E-PU-WSAL",
+  "mit_nummer": false,
+  "frage": "Von welchem Lieferanten beziehen wir den Artikel „Aus-/Wechselschalter UP, Serie Pura, aluminium“ von Elmeka?",
+  "antwort": [
+   "Elmeka Vertrieb Deutschland GmbH"
+  ],
+  "noetig": [
+   "E-PU-WSAL"
+  ]
+ },
+ {
+  "id": "T1-27",
+  "typ": "T1",
+  "artikel": "N-LP3030-65",
+  "mit_nummer": true,
+  "frage": "Von welchem Lieferanten beziehen wir Artikel N-LP3030-65?",
+  "antwort": [
+   "Nordkap Industrievertretung KG"
+  ],
+  "noetig": [
+   "N-LP3030-65"
+  ]
+ },
+ {
+  "id": "T1-28",
+  "typ": "T1",
+  "artikel": "V-KK60110G",
+  "mit_nummer": false,
+  "frage": "Von welchem Lieferanten beziehen wir den Artikel „Kabelkanal 60x110 mm, 2 m, grau“ von Voltaris?",
+  "antwort": [
+   "Voltaris Werksvertretung Bayern"
+  ],
+  "noetig": [
+   "V-KK60110G"
+  ]
+ },
+ {
+  "id": "T1-29",
+  "typ": "T1",
+  "artikel": "V-FI463030",
+  "mit_nummer": true,
+  "frage": "Von welchem Lieferanten beziehen wir Artikel V-FI463030?",
+  "antwort": [
+   "Elektro-Kontor Süd GmbH"
+  ],
+  "noetig": [
+   "V-FI463030"
+  ]
+ },
+ {
+  "id": "T1-30",
+  "typ": "T1",
+  "artikel": "E-LS1B06-2",
+  "mit_nummer": false,
+  "frage": "Von welchem Lieferanten beziehen wir den Artikel „Sicherungsautomat 6 A, Charakteristik B, 1P, Generation 2“ von Elmeka?",
+  "antwort": [
+   "Elmeka Vertrieb Deutschland GmbH"
+  ],
+  "noetig": [
+   "E-LS1B06-2"
+  ]
+ },
+ {
+  "id": "T2-01",
+  "typ": "T2",
+  "artikel": "V-FI440030",
+  "mit_nummer": true,
+  "frage": "Welche Ersatzartikel für Artikel V-FI440030 sind ab Lager lieferbar?",
+  "antwort": [
+   "E-FI440030",
+   "N-FI440030"
+  ],
+  "noetig": [
+   "E-FI440030",
+   "N-FI440030",
+   "V-FI440030"
+  ]
+ },
+ {
+  "id": "T2-02",
+  "typ": "T2",
+  "artikel": "N-FJ-SDAL",
+  "mit_nummer": false,
+  "frage": "Welche Ersatzartikel für den Artikel „Socket Schuko UP, Serie Fjord, aluminium“ von Nordkap sind ab Lager lieferbar?",
+  "antwort": [
+   "V-LI-SDAL"
+  ],
+  "noetig": [
+   "E-PU-SDAL",
+   "N-FJ-SDAL",
+   "V-LI-SDAL"
+  ]
+ },
+ {
+  "id": "T2-03",
+  "typ": "T2",
+  "artikel": "V-LI-JARW",
+  "mit_nummer": true,
+  "frage": "Welche Ersatzartikel für Artikel V-LI-JARW sind ab Lager lieferbar?",
+  "antwort": [],
+  "noetig": [
+   "E-PU-JARW",
+   "N-FJ-JARW",
+   "V-LI-JARW"
+  ]
+ },
+ {
+  "id": "T2-04",
+  "typ": "T2",
+  "artikel": "N-FI425300-2",
+  "mit_nummer": false,
+  "frage": "Welche Ersatzartikel für den Artikel „RCCB 4-pol 25A 300mA A, Generation 2“ von Nordkap sind ab Lager lieferbar?",
+  "antwort": [
+   "E-FI425300"
+  ],
+  "noetig": [
+   "E-FI425300",
+   "N-FI425300-2",
+   "V-FI425300"
+  ]
+ },
+ {
+  "id": "T2-05",
+  "typ": "T2",
+  "artikel": "N-FI240030",
+  "mit_nummer": true,
+  "frage": "Welche Ersatzartikel für Artikel N-FI240030 sind ab Lager lieferbar?",
+  "antwort": [],
+  "noetig": [
+   "E-FI240030-2",
+   "N-FI240030",
+   "V-FI240030-2"
+  ]
+ },
+ {
+  "id": "T2-06",
+  "typ": "T2",
+  "artikel": "N-LS1C16-2",
+  "mit_nummer": false,
+  "frage": "Welche Ersatzartikel für den Artikel „MCB C 16A 1-pol 6kA, Generation 2“ von Nordkap sind ab Lager lieferbar?",
+  "antwort": [
+   "E-LS1C16-2"
+  ],
+  "noetig": [
+   "E-LS1C16-2",
+   "N-LS1C16-2",
+   "V-LS1C16"
+  ]
+ },
+ {
+  "id": "T2-07",
+  "typ": "T2",
+  "artikel": "V-KK3030W",
+  "mit_nummer": true,
+  "frage": "Welche Ersatzartikel für Artikel V-KK3030W sind ab Lager lieferbar?",
+  "antwort": [],
+  "noetig": [
+   "N-KK3030W",
+   "V-KK3030W"
+  ]
+ },
+ {
+  "id": "T2-08",
+  "typ": "T2",
+  "artikel": "V-LS1B20",
+  "mit_nummer": false,
+  "frage": "Welche Ersatzartikel für den Artikel „Leitungsschutzschalter B20, 1-polig, 6 kA“ von Voltaris sind ab Lager lieferbar?",
+  "antwort": [
+   "E-LS1B20",
+   "N-LS1B20"
+  ],
+  "noetig": [
+   "E-LS1B20",
+   "N-LS1B20",
+   "V-LS1B20"
+  ]
+ },
+ {
+  "id": "T2-09",
+  "typ": "T2",
+  "artikel": "N-LS1B13-2",
+  "mit_nummer": true,
+  "frage": "Welche Ersatzartikel für Artikel N-LS1B13-2 sind ab Lager lieferbar?",
+  "antwort": [
+   "E-LS1B13",
+   "V-LS1B13"
+  ],
+  "noetig": [
+   "E-LS1B13",
+   "N-LS1B13-2",
+   "V-LS1B13"
+  ]
+ },
+ {
+  "id": "T2-10",
+  "typ": "T2",
+  "artikel": "V-KK6060G",
+  "mit_nummer": false,
+  "frage": "Welche Ersatzartikel für den Artikel „Kabelkanal 60x60 mm, 2 m, grau“ von Voltaris sind ab Lager lieferbar?",
+  "antwort": [
+   "N-KK6060G"
+  ],
+  "noetig": [
+   "N-KK6060G",
+   "V-KK6060G"
+  ]
+ },
+ {
+  "id": "T2-11",
+  "typ": "T2",
+  "artikel": "E-LS3B20",
+  "mit_nummer": true,
+  "frage": "Welche Ersatzartikel für Artikel E-LS3B20 sind ab Lager lieferbar?",
+  "antwort": [],
+  "noetig": [
+   "E-LS3B20",
+   "N-LS3B20",
+   "V-LS3B20-2"
+  ]
+ },
+ {
+  "id": "T2-12",
+  "typ": "T2",
+  "artikel": "V-LS1C06-2",
+  "mit_nummer": false,
+  "frage": "Welche Ersatzartikel für den Artikel „Leitungsschutzschalter C6, 1-polig, 6 kA, Generation 2“ von Voltaris sind ab Lager lieferbar?",
+  "antwort": [
+   "E-LS1C06",
+   "N-LS1C06"
+  ],
+  "noetig": [
+   "E-LS1C06",
+   "N-LS1C06",
+   "V-LS1C06-2"
+  ]
+ },
+ {
+  "id": "T2-13",
+  "typ": "T2",
+  "artikel": "N-FI425030-2",
+  "mit_nummer": true,
+  "frage": "Welche Ersatzartikel für Artikel N-FI425030-2 sind ab Lager lieferbar?",
+  "antwort": [
+   "V-FI425030"
+  ],
+  "noetig": [
+   "E-FI425030-2",
+   "N-FI425030-2",
+   "V-FI425030"
+  ]
+ },
+ {
+  "id": "T2-14",
+  "typ": "T2",
+  "artikel": "V-LP3030-30",
+  "mit_nummer": false,
+  "frage": "Welche Ersatzartikel für den Artikel „LED-Panel 30x30 cm, 18 W, 3000 K“ von Voltaris sind ab Lager lieferbar?",
+  "antwort": [
+   "E-LP3030-30"
+  ],
+  "noetig": [
+   "E-LP3030-30",
+   "N-LP3030-30",
+   "V-LP3030-30"
+  ]
+ },
+ {
+  "id": "T2-15",
+  "typ": "T2",
+  "artikel": "V-LS1B06-2",
+  "mit_nummer": true,
+  "frage": "Welche Ersatzartikel für Artikel V-LS1B06-2 sind ab Lager lieferbar?",
+  "antwort": [
+   "E-LS1B06-2"
+  ],
+  "noetig": [
+   "E-LS1B06-2",
+   "N-LS1B06",
+   "V-LS1B06-2"
+  ]
+ },
+ {
+  "id": "T2-16",
+  "typ": "T2",
+  "artikel": "N-FI440300",
+  "mit_nummer": false,
+  "frage": "Welche Ersatzartikel für den Artikel „RCCB 4-pol 40A 300mA A“ von Nordkap sind ab Lager lieferbar?",
+  "antwort": [],
+  "noetig": [
+   "E-FI440300-2",
+   "N-FI440300",
+   "V-FI440300"
+  ]
+ },
+ {
+  "id": "T2-17",
+  "typ": "T2",
+  "artikel": "V-KK2020G",
+  "mit_nummer": true,
+  "frage": "Welche Ersatzartikel für Artikel V-KK2020G sind ab Lager lieferbar?",
+  "antwort": [],
+  "noetig": [
+   "N-KK2020G",
+   "V-KK2020G"
+  ]
+ },
+ {
+  "id": "T2-18",
+  "typ": "T2",
+  "artikel": "V-LS3C16-2",
+  "mit_nummer": false,
+  "frage": "Welche Ersatzartikel für den Artikel „Leitungsschutzschalter C16, 3-polig, 6 kA, Generation 2“ von Voltaris sind ab Lager lieferbar?",
+  "antwort": [
+   "E-LS3C16-2",
+   "N-LS3C16"
+  ],
+  "noetig": [
+   "E-LS3C16-2",
+   "N-LS3C16",
+   "V-LS3C16-2"
+  ]
+ },
+ {
+  "id": "T2-19",
+  "typ": "T2",
+  "artikel": "N-FJ-SDAN",
+  "mit_nummer": true,
+  "frage": "Welche Ersatzartikel für Artikel N-FJ-SDAN sind ab Lager lieferbar?",
+  "antwort": [
+   "E-PU-SDAN"
+  ],
+  "noetig": [
+   "E-PU-SDAN",
+   "N-FJ-SDAN",
+   "V-LI-SDAN"
+  ]
+ },
+ {
+  "id": "T2-20",
+  "typ": "T2",
+  "artikel": "E-FI425030-2",
+  "mit_nummer": false,
+  "frage": "Welche Ersatzartikel für den Artikel „Fehlerstromschutzschalter 25/0,03 A 4P Typ A, Generation 2“ von Elmeka sind ab Lager lieferbar?",
+  "antwort": [
+   "N-FI425030-2",
+   "V-FI425030"
+  ],
+  "noetig": [
+   "E-FI425030-2",
+   "N-FI425030-2",
+   "V-FI425030"
+  ]
+ },
+ {
+  "id": "T2-21",
+  "typ": "T2",
+  "artikel": "V-LI-SSAL",
+  "mit_nummer": true,
+  "frage": "Welche Ersatzartikel für Artikel V-LI-SSAL sind ab Lager lieferbar?",
+  "antwort": [
+   "E-PU-SSAL"
+  ],
+  "noetig": [
+   "E-PU-SSAL",
+   "N-FJ-SSAL",
+   "V-LI-SSAL"
+  ]
+ },
+ {
+  "id": "T2-22",
+  "typ": "T2",
+  "artikel": "V-LI-WSRW",
+  "mit_nummer": false,
+  "frage": "Welche Ersatzartikel für den Artikel „Wechselschalter UP, Serie Linea, reinweiß“ von Voltaris sind ab Lager lieferbar?",
+  "antwort": [
+   "E-PU-WSRW"
+  ],
+  "noetig": [
+   "E-PU-WSRW",
+   "N-FJ-WSRW",
+   "V-LI-WSRW"
+  ]
+ },
+ {
+  "id": "T2-23",
+  "typ": "T2",
+  "artikel": "E-FI463030",
+  "mit_nummer": true,
+  "frage": "Welche Ersatzartikel für Artikel E-FI463030 sind ab Lager lieferbar?",
+  "antwort": [
+   "V-FI463030"
+  ],
+  "noetig": [
+   "E-FI463030",
+   "N-FI463030",
+   "V-FI463030"
+  ]
+ },
+ {
+  "id": "T2-24",
+  "typ": "T2",
+  "artikel": "N-LP3030-40",
+  "mit_nummer": false,
+  "frage": "Welche Ersatzartikel für den Artikel „Panel LED 30x30 cm 18W 4000K“ von Nordkap sind ab Lager lieferbar?",
+  "antwort": [],
+  "noetig": [
+   "E-LP3030-40",
+   "N-LP3030-40",
+   "V-LP3030-40"
+  ]
+ },
+ {
+  "id": "T2-25",
+  "typ": "T2",
+  "artikel": "E-PU-WSAL",
+  "mit_nummer": true,
+  "frage": "Welche Ersatzartikel für Artikel E-PU-WSAL sind ab Lager lieferbar?",
+  "antwort": [
+   "N-FJ-WSAL",
+   "V-LI-WSAL"
+  ],
+  "noetig": [
+   "E-PU-WSAL",
+   "N-FJ-WSAL",
+   "V-LI-WSAL"
+  ]
+ },
+ {
+  "id": "T2-26",
+  "typ": "T2",
+  "artikel": "V-KK4060W",
+  "mit_nummer": false,
+  "frage": "Welche Ersatzartikel für den Artikel „Kabelkanal 40x60 mm, 2 m, weiß“ von Voltaris sind ab Lager lieferbar?",
+  "antwort": [
+   "N-KK4060W"
+  ],
+  "noetig": [
+   "N-KK4060W",
+   "V-KK4060W"
+  ]
+ },
+ {
+  "id": "T2-27",
+  "typ": "T2",
+  "artikel": "E-FI440300-2",
+  "mit_nummer": true,
+  "frage": "Welche Ersatzartikel für Artikel E-FI440300-2 sind ab Lager lieferbar?",
+  "antwort": [
+   "N-FI440300"
+  ],
+  "noetig": [
+   "E-FI440300-2",
+   "N-FI440300",
+   "V-FI440300"
+  ]
+ },
+ {
+  "id": "T2-28",
+  "typ": "T2",
+  "artikel": "V-LP3012-40",
+  "mit_nummer": false,
+  "frage": "Welche Ersatzartikel für den Artikel „LED-Panel 30x120 cm, 40 W, 4000 K“ von Voltaris sind ab Lager lieferbar?",
+  "antwort": [
+   "N-LP3012-40-2"
+  ],
+  "noetig": [
+   "E-LP3012-40-2",
+   "N-LP3012-40-2",
+   "V-LP3012-40"
+  ]
+ },
+ {
+  "id": "T2-29",
+  "typ": "T2",
+  "artikel": "V-KK4040W",
+  "mit_nummer": true,
+  "frage": "Welche Ersatzartikel für Artikel V-KK4040W sind ab Lager lieferbar?",
+  "antwort": [
+   "N-KK4040W"
+  ],
+  "noetig": [
+   "N-KK4040W",
+   "V-KK4040W"
+  ]
+ },
+ {
+  "id": "T2-30",
+  "typ": "T2",
+  "artikel": "E-FI463300-2",
+  "mit_nummer": false,
+  "frage": "Welche Ersatzartikel für den Artikel „Fehlerstromschutzschalter 63/0,30 A 4P Typ A, Generation 2“ von Elmeka sind ab Lager lieferbar?",
+  "antwort": [
+   "V-FI463300-2"
+  ],
+  "noetig": [
+   "E-FI463300-2",
+   "N-FI463300",
+   "V-FI463300-2"
+  ]
+ },
+ {
+  "id": "T3-01",
+  "typ": "T3",
+  "artikel": "V-LS1C16",
+  "mit_nummer": true,
+  "frage": "Welche Ersatzartikel für Artikel V-LS1C16 kommen vom selben Lieferanten wie dieser Artikel und sind ab Lager lieferbar?",
+  "antwort": [
+   "N-LS1C16-2"
+  ],
+  "noetig": [
+   "E-LS1C16-2",
+   "N-LS1C16-2",
+   "V-LS1C16"
+  ]
+ },
+ {
+  "id": "T3-02",
+  "typ": "T3",
+  "artikel": "N-FI240300",
+  "mit_nummer": false,
+  "frage": "Welche Ersatzartikel für den Artikel „RCCB 2-pol 40A 300mA A“ von Nordkap kommen vom selben Lieferanten wie dieser Artikel und sind ab Lager lieferbar?",
+  "antwort": [
+   "V-FI240300-2"
+  ],
+  "noetig": [
+   "E-FI240300",
+   "N-FI240300",
+   "V-FI240300-2"
+  ]
+ },
+ {
+  "id": "T3-03",
+  "typ": "T3",
+  "artikel": "V-FI240300-2",
+  "mit_nummer": true,
+  "frage": "Welche Ersatzartikel für Artikel V-FI240300-2 kommen vom selben Lieferanten wie dieser Artikel und sind ab Lager lieferbar?",
+  "antwort": [
+   "N-FI240300"
+  ],
+  "noetig": [
+   "E-FI240300",
+   "N-FI240300",
+   "V-FI240300-2"
+  ]
+ },
+ {
+  "id": "T3-04",
+  "typ": "T3",
+  "artikel": "N-FJ-TAAL",
+  "mit_nummer": false,
+  "frage": "Welche Ersatzartikel für den Artikel „Push button NO UP, Serie Fjord, aluminium“ von Nordkap kommen vom selben Lieferanten wie dieser Artikel und sind ab Lager lieferbar?",
+  "antwort": [],
+  "noetig": [
+   "E-PU-TAAL",
+   "N-FJ-TAAL",
+   "V-LI-TAAL"
+  ]
+ },
+ {
+  "id": "T3-05",
+  "typ": "T3",
+  "artikel": "N-LS1B25-2",
+  "mit_nummer": true,
+  "frage": "Welche Ersatzartikel für Artikel N-LS1B25-2 kommen vom selben Lieferanten wie dieser Artikel und sind ab Lager lieferbar?",
+  "antwort": [],
+  "noetig": [
+   "E-LS1B25",
+   "N-LS1B25-2",
+   "V-LS1B25"
+  ]
+ },
+ {
+  "id": "T3-06",
+  "typ": "T3",
+  "artikel": "E-LP3012-40-2",
+  "mit_nummer": false,
+  "frage": "Welche Ersatzartikel für den Artikel „LED-Einlegeleuchte 30x120 cm 40 W Lichtfarbe 40, Generation 2“ von Elmeka kommen vom selben Lieferanten wie dieser Artikel und sind ab Lager lieferbar?",
+  "antwort": [
+   "V-LP3012-40"
+  ],
+  "noetig": [
+   "E-LP3012-40-2",
+   "N-LP3012-40-2",
+   "V-LP3012-40"
+  ]
+ },
+ {
+  "id": "T3-07",
+  "typ": "T3",
+  "artikel": "V-FI240030-2",
+  "mit_nummer": true,
+  "frage": "Welche Ersatzartikel für Artikel V-FI240030-2 kommen vom selben Lieferanten wie dieser Artikel und sind ab Lager lieferbar?",
+  "antwort": [
+   "N-FI240030"
+  ],
+  "noetig": [
+   "E-FI240030-2",
+   "N-FI240030",
+   "V-FI240030-2"
+  ]
+ },
+ {
+  "id": "T3-08",
+  "typ": "T3",
+  "artikel": "V-LP3012-65-2",
+  "mit_nummer": false,
+  "frage": "Welche Ersatzartikel für den Artikel „LED-Panel 30x120 cm, 40 W, 6500 K, Generation 2“ von Voltaris kommen vom selben Lieferanten wie dieser Artikel und sind ab Lager lieferbar?",
+  "antwort": [
+   "E-LP3012-65"
+  ],
+  "noetig": [
+   "E-LP3012-65",
+   "N-LP3012-65",
+   "V-LP3012-65-2"
+  ]
+ },
+ {
+  "id": "T3-09",
+  "typ": "T3",
+  "artikel": "V-KK2020W",
+  "mit_nummer": true,
+  "frage": "Welche Ersatzartikel für Artikel V-KK2020W kommen vom selben Lieferanten wie dieser Artikel und sind ab Lager lieferbar?",
+  "antwort": [],
+  "noetig": [
+   "N-KK2020W",
+   "V-KK2020W"
+  ]
+ },
+ {
+  "id": "T3-10",
+  "typ": "T3",
+  "artikel": "V-LS3C32-2",
+  "mit_nummer": false,
+  "frage": "Welche Ersatzartikel für den Artikel „Leitungsschutzschalter C32, 3-polig, 6 kA, Generation 2“ von Voltaris kommen vom selben Lieferanten wie dieser Artikel und sind ab Lager lieferbar?",
+  "antwort": [
+   "N-LS3C32"
+  ],
+  "noetig": [
+   "E-LS3C32",
+   "N-LS3C32",
+   "V-LS3C32-2"
+  ]
+ },
+ {
+  "id": "T3-11",
+  "typ": "T3",
+  "artikel": "N-LS1C20-2",
+  "mit_nummer": true,
+  "frage": "Welche Ersatzartikel für Artikel N-LS1C20-2 kommen vom selben Lieferanten wie dieser Artikel und sind ab Lager lieferbar?",
+  "antwort": [
+   "V-LS1C20"
+  ],
+  "noetig": [
+   "E-LS1C20",
+   "N-LS1C20-2",
+   "V-LS1C20"
+  ]
+ },
+ {
+  "id": "T3-12",
+  "typ": "T3",
+  "artikel": "V-LS1C06-2",
+  "mit_nummer": false,
+  "frage": "Welche Ersatzartikel für den Artikel „Leitungsschutzschalter C6, 1-polig, 6 kA, Generation 2“ von Voltaris kommen vom selben Lieferanten wie dieser Artikel und sind ab Lager lieferbar?",
+  "antwort": [
+   "N-LS1C06"
+  ],
+  "noetig": [
+   "E-LS1C06",
+   "N-LS1C06",
+   "V-LS1C06-2"
+  ]
+ },
+ {
+  "id": "T3-13",
+  "typ": "T3",
+  "artikel": "N-FI440030",
+  "mit_nummer": true,
+  "frage": "Welche Ersatzartikel für Artikel N-FI440030 kommen vom selben Lieferanten wie dieser Artikel und sind ab Lager lieferbar?",
+  "antwort": [
+   "V-FI440030"
+  ],
+  "noetig": [
+   "E-FI440030",
+   "N-FI440030",
+   "V-FI440030"
+  ]
+ },
+ {
+  "id": "T3-14",
+  "typ": "T3",
+  "artikel": "N-FJ-JAAL",
+  "mit_nummer": false,
+  "frage": "Welche Ersatzartikel für den Artikel „Blind switch UP, Serie Fjord, aluminium“ von Nordkap kommen vom selben Lieferanten wie dieser Artikel und sind ab Lager lieferbar?",
+  "antwort": [],
+  "noetig": [
+   "E-PU-JAAL",
+   "N-FJ-JAAL",
+   "V-LI-JAAL"
+  ]
+ },
+ {
+  "id": "T3-15",
+  "typ": "T3",
+  "artikel": "V-KK2020G",
+  "mit_nummer": true,
+  "frage": "Welche Ersatzartikel für Artikel V-KK2020G kommen vom selben Lieferanten wie dieser Artikel und sind ab Lager lieferbar?",
+  "antwort": [],
+  "noetig": [
+   "N-KK2020G",
+   "V-KK2020G"
+  ]
+ },
+ {
+  "id": "T3-16",
+  "typ": "T3",
+  "artikel": "E-PU-JAAN",
+  "mit_nummer": false,
+  "frage": "Welche Ersatzartikel für den Artikel „Jalousie-Wippschalter UP, Serie Pura, anthrazit“ von Elmeka kommen vom selben Lieferanten wie dieser Artikel und sind ab Lager lieferbar?",
+  "antwort": [],
+  "noetig": [
+   "E-PU-JAAN",
+   "N-FJ-JAAN",
+   "V-LI-JAAN"
+  ]
+ },
+ {
+  "id": "T3-17",
+  "typ": "T3",
+  "artikel": "V-LS3B32",
+  "mit_nummer": true,
+  "frage": "Welche Ersatzartikel für Artikel V-LS3B32 kommen vom selben Lieferanten wie dieser Artikel und sind ab Lager lieferbar?",
+  "antwort": [
+   "N-LS3B32"
+  ],
+  "noetig": [
+   "E-LS3B32-2",
+   "N-LS3B32",
+   "V-LS3B32"
+  ]
+ },
+ {
+  "id": "T3-18",
+  "typ": "T3",
+  "artikel": "N-KK4060W",
+  "mit_nummer": false,
+  "frage": "Welche Ersatzartikel für den Artikel „Trunking 40x60 2m weiß“ von Nordkap kommen vom selben Lieferanten wie dieser Artikel und sind ab Lager lieferbar?",
+  "antwort": [],
+  "noetig": [
+   "N-KK4060W",
+   "V-KK4060W"
+  ]
+ },
+ {
+  "id": "T3-19",
+  "typ": "T3",
+  "artikel": "V-FI225030",
+  "mit_nummer": true,
+  "frage": "Welche Ersatzartikel für Artikel V-FI225030 kommen vom selben Lieferanten wie dieser Artikel und sind ab Lager lieferbar?",
+  "antwort": [
+   "N-FI225030"
+  ],
+  "noetig": [
+   "E-FI225030",
+   "N-FI225030",
+   "V-FI225030"
+  ]
+ },
+ {
+  "id": "T3-20",
+  "typ": "T3",
+  "artikel": "V-LS1C32",
+  "mit_nummer": false,
+  "frage": "Welche Ersatzartikel für den Artikel „Leitungsschutzschalter C32, 1-polig, 6 kA“ von Voltaris kommen vom selben Lieferanten wie dieser Artikel und sind ab Lager lieferbar?",
+  "antwort": [],
+  "noetig": [
+   "E-LS1C32-2",
+   "N-LS1C32",
+   "V-LS1C32"
+  ]
+ },
+ {
+  "id": "T3-21",
+  "typ": "T3",
+  "artikel": "N-LS1B20",
+  "mit_nummer": true,
+  "frage": "Welche Ersatzartikel für Artikel N-LS1B20 kommen vom selben Lieferanten wie dieser Artikel und sind ab Lager lieferbar?",
+  "antwort": [
+   "V-LS1B20"
+  ],
+  "noetig": [
+   "E-LS1B20",
+   "N-LS1B20",
+   "V-LS1B20"
+  ]
+ },
+ {
+  "id": "T3-22",
+  "typ": "T3",
+  "artikel": "N-LS3C13-2",
+  "mit_nummer": false,
+  "frage": "Welche Ersatzartikel für den Artikel „MCB C 13A 3-pol 6kA, Generation 2“ von Nordkap kommen vom selben Lieferanten wie dieser Artikel und sind ab Lager lieferbar?",
+  "antwort": [
+   "V-LS3C13"
+  ],
+  "noetig": [
+   "E-LS3C13",
+   "N-LS3C13-2",
+   "V-LS3C13"
+  ]
+ },
+ {
+  "id": "T3-23",
+  "typ": "T3",
+  "artikel": "V-LS1C13",
+  "mit_nummer": true,
+  "frage": "Welche Ersatzartikel für Artikel V-LS1C13 kommen vom selben Lieferanten wie dieser Artikel und sind ab Lager lieferbar?",
+  "antwort": [
+   "N-LS1C13-2"
+  ],
+  "noetig": [
+   "E-LS1C13-2",
+   "N-LS1C13-2",
+   "V-LS1C13"
+  ]
+ },
+ {
+  "id": "T3-24",
+  "typ": "T3",
+  "artikel": "N-LS3B16",
+  "mit_nummer": false,
+  "frage": "Welche Ersatzartikel für den Artikel „MCB B 16A 3-pol 6kA“ von Nordkap kommen vom selben Lieferanten wie dieser Artikel und sind ab Lager lieferbar?",
+  "antwort": [
+   "V-LS3B16"
+  ],
+  "noetig": [
+   "E-LS3B16",
+   "N-LS3B16",
+   "V-LS3B16"
+  ]
+ },
+ {
+  "id": "T3-25",
+  "typ": "T3",
+  "artikel": "V-LP6262-40",
+  "mit_nummer": true,
+  "frage": "Welche Ersatzartikel für Artikel V-LP6262-40 kommen vom selben Lieferanten wie dieser Artikel und sind ab Lager lieferbar?",
+  "antwort": [
+   "E-LP6262-40"
+  ],
+  "noetig": [
+   "E-LP6262-40",
+   "N-LP6262-40",
+   "V-LP6262-40"
+  ]
+ },
+ {
+  "id": "T3-26",
+  "typ": "T3",
+  "artikel": "V-LS3C13",
+  "mit_nummer": false,
+  "frage": "Welche Ersatzartikel für den Artikel „Leitungsschutzschalter C13, 3-polig, 6 kA“ von Voltaris kommen vom selben Lieferanten wie dieser Artikel und sind ab Lager lieferbar?",
+  "antwort": [
+   "N-LS3C13-2"
+  ],
+  "noetig": [
+   "E-LS3C13",
+   "N-LS3C13-2",
+   "V-LS3C13"
+  ]
+ },
+ {
+  "id": "T3-27",
+  "typ": "T3",
+  "artikel": "E-PU-SDAL",
+  "mit_nummer": true,
+  "frage": "Welche Ersatzartikel für Artikel E-PU-SDAL kommen vom selben Lieferanten wie dieser Artikel und sind ab Lager lieferbar?",
+  "antwort": [],
+  "noetig": [
+   "E-PU-SDAL",
+   "N-FJ-SDAL",
+   "V-LI-SDAL"
+  ]
+ },
+ {
+  "id": "T3-28",
+  "typ": "T3",
+  "artikel": "N-LS3B13",
+  "mit_nummer": false,
+  "frage": "Welche Ersatzartikel für den Artikel „MCB B 13A 3-pol 6kA“ von Nordkap kommen vom selben Lieferanten wie dieser Artikel und sind ab Lager lieferbar?",
+  "antwort": [],
+  "noetig": [
+   "E-LS3B13",
+   "N-LS3B13",
+   "V-LS3B13"
+  ]
+ },
+ {
+  "id": "T3-29",
+  "typ": "T3",
+  "artikel": "V-FI263030",
+  "mit_nummer": true,
+  "frage": "Welche Ersatzartikel für Artikel V-FI263030 kommen vom selben Lieferanten wie dieser Artikel und sind ab Lager lieferbar?",
+  "antwort": [],
+  "noetig": [
+   "E-FI263030",
+   "N-FI263030",
+   "V-FI263030"
+  ]
+ },
+ {
+  "id": "T3-30",
+  "typ": "T3",
+  "artikel": "E-FI440030",
+  "mit_nummer": false,
+  "frage": "Welche Ersatzartikel für den Artikel „Fehlerstromschutzschalter 40/0,03 A 4P Typ A“ von Elmeka kommen vom selben Lieferanten wie dieser Artikel und sind ab Lager lieferbar?",
+  "antwort": [],
+  "noetig": [
+   "E-FI440030",
+   "N-FI440030",
+   "V-FI440030"
+  ]
+ },
+ {
+  "id": "T4-01",
+  "typ": "T4",
+  "artikel": "N-FI263030",
+  "mit_nummer": true,
+  "frage": "Welches Zubehör zu Artikel N-FI263030 ist ab Lager lieferbar?",
+  "antwort": [
+   "N-HS11"
+  ],
+  "noetig": [
+   "N-FI263030",
+   "N-HS11"
+  ]
+ },
+ {
+  "id": "T4-02",
+  "typ": "T4",
+  "artikel": "E-LS3C10",
+  "mit_nummer": false,
+  "frage": "Welches Zubehör zu dem Artikel „Sicherungsautomat 10 A, Charakteristik C, 3P“ von Elmeka ist ab Lager lieferbar?",
+  "antwort": [
+   "E-PS312"
+  ],
+  "noetig": [
+   "E-HS11",
+   "E-LS3C10",
+   "E-PS312"
+  ]
+ },
+ {
+  "id": "T4-03",
+  "typ": "T4",
+  "artikel": "V-FI263030",
+  "mit_nummer": true,
+  "frage": "Welches Zubehör zu Artikel V-FI263030 ist ab Lager lieferbar?",
+  "antwort": [
+   "V-HS11"
+  ],
+  "noetig": [
+   "V-FI263030",
+   "V-HS11"
+  ]
+ },
+ {
+  "id": "T4-04",
+  "typ": "T4",
+  "artikel": "E-LP3030-40",
+  "mit_nummer": false,
+  "frage": "Welches Zubehör zu dem Artikel „LED-Einlegeleuchte 30x30 cm 18 W Lichtfarbe 40“ von Elmeka ist ab Lager lieferbar?",
+  "antwort": [
+   "E-LP-AR3030",
+   "E-LP-SEIL"
+  ],
+  "noetig": [
+   "E-LP-AR3030",
+   "E-LP-SEIL",
+   "E-LP-TR18",
+   "E-LP3030-40"
+  ]
+ },
+ {
+  "id": "T4-05",
+  "typ": "T4",
+  "artikel": "V-LS1C10",
+  "mit_nummer": true,
+  "frage": "Welches Zubehör zu Artikel V-LS1C10 ist ab Lager lieferbar?",
+  "antwort": [
+   "V-HS11"
+  ],
+  "noetig": [
+   "V-HS11",
+   "V-LS1C10",
+   "V-PS112"
+  ]
+ },
+ {
+  "id": "T4-06",
+  "typ": "T4",
+  "artikel": "V-LI-TAAL",
+  "mit_nummer": false,
+  "frage": "Welches Zubehör zu dem Artikel „Taster UP, Serie Linea, aluminium“ von Voltaris ist ab Lager lieferbar?",
+  "antwort": [
+   "V-LI-R1AL"
+  ],
+  "noetig": [
+   "V-LI-R1AL",
+   "V-LI-R2AL",
+   "V-LI-R3AL",
+   "V-LI-TAAL"
+  ]
+ },
+ {
+  "id": "T4-07",
+  "typ": "T4",
+  "artikel": "V-LP3030-30",
+  "mit_nummer": true,
+  "frage": "Welches Zubehör zu Artikel V-LP3030-30 ist ab Lager lieferbar?",
+  "antwort": [
+   "V-LP-AR3030"
+  ],
+  "noetig": [
+   "V-LP-AR3030",
+   "V-LP-SEIL",
+   "V-LP-TR18",
+   "V-LP3030-30"
+  ]
+ },
+ {
+  "id": "T4-08",
+  "typ": "T4",
+  "artikel": "E-LS1C10",
+  "mit_nummer": false,
+  "frage": "Welches Zubehör zu dem Artikel „Sicherungsautomat 10 A, Charakteristik C, 1P“ von Elmeka ist ab Lager lieferbar?",
+  "antwort": [],
+  "noetig": [
+   "E-HS11",
+   "E-LS1C10",
+   "E-PS112"
+  ]
+ },
+ {
+  "id": "T4-09",
+  "typ": "T4",
+  "artikel": "E-LP3012-40-2",
+  "mit_nummer": true,
+  "frage": "Welches Zubehör zu Artikel E-LP3012-40-2 ist ab Lager lieferbar?",
+  "antwort": [
+   "E-LP-SEIL",
+   "E-LP-TR40"
+  ],
+  "noetig": [
+   "E-LP-AR3012",
+   "E-LP-SEIL",
+   "E-LP-TR40",
+   "E-LP3012-40-2"
+  ]
+ },
+ {
+  "id": "T4-10",
+  "typ": "T4",
+  "artikel": "E-FI440030",
+  "mit_nummer": false,
+  "frage": "Welches Zubehör zu dem Artikel „Fehlerstromschutzschalter 40/0,03 A 4P Typ A“ von Elmeka ist ab Lager lieferbar?",
+  "antwort": [],
+  "noetig": [
+   "E-FI440030",
+   "E-HS11"
+  ]
+ },
+ {
+  "id": "T4-11",
+  "typ": "T4",
+  "artikel": "V-LS3C16-2",
+  "mit_nummer": true,
+  "frage": "Welches Zubehör zu Artikel V-LS3C16-2 ist ab Lager lieferbar?",
+  "antwort": [
+   "V-HS11",
+   "V-PS312"
+  ],
+  "noetig": [
+   "V-HS11",
+   "V-LS3C16-2",
+   "V-PS312"
+  ]
+ },
+ {
+  "id": "T4-12",
+  "typ": "T4",
+  "artikel": "N-LS1B20",
+  "mit_nummer": false,
+  "frage": "Welches Zubehör zu dem Artikel „MCB B 20A 1-pol 6kA“ von Nordkap ist ab Lager lieferbar?",
+  "antwort": [
+   "N-HS11",
+   "N-PS112"
+  ],
+  "noetig": [
+   "N-HS11",
+   "N-LS1B20",
+   "N-PS112"
+  ]
+ },
+ {
+  "id": "T4-13",
+  "typ": "T4",
+  "artikel": "V-LS1C20",
+  "mit_nummer": true,
+  "frage": "Welches Zubehör zu Artikel V-LS1C20 ist ab Lager lieferbar?",
+  "antwort": [
+   "V-HS11"
+  ],
+  "noetig": [
+   "V-HS11",
+   "V-LS1C20",
+   "V-PS112"
+  ]
+ },
+ {
+  "id": "T4-14",
+  "typ": "T4",
+  "artikel": "E-LS1C13-2",
+  "mit_nummer": false,
+  "frage": "Welches Zubehör zu dem Artikel „Sicherungsautomat 13 A, Charakteristik C, 1P, Generation 2“ von Elmeka ist ab Lager lieferbar?",
+  "antwort": [],
+  "noetig": [
+   "E-HS11",
+   "E-LS1C13-2",
+   "E-PS112"
+  ]
+ },
+ {
+  "id": "T4-15",
+  "typ": "T4",
+  "artikel": "V-LS3B06-2",
+  "mit_nummer": true,
+  "frage": "Welches Zubehör zu Artikel V-LS3B06-2 ist ab Lager lieferbar?",
+  "antwort": [
+   "V-HS11",
+   "V-PS312"
+  ],
+  "noetig": [
+   "V-HS11",
+   "V-LS3B06-2",
+   "V-PS312"
+  ]
+ },
+ {
+  "id": "T4-16",
+  "typ": "T4",
+  "artikel": "E-LS1C32-2",
+  "mit_nummer": false,
+  "frage": "Welches Zubehör zu dem Artikel „Sicherungsautomat 32 A, Charakteristik C, 1P, Generation 2“ von Elmeka ist ab Lager lieferbar?",
+  "antwort": [],
+  "noetig": [
+   "E-HS11",
+   "E-LS1C32-2",
+   "E-PS112"
+  ]
+ },
+ {
+  "id": "T4-17",
+  "typ": "T4",
+  "artikel": "E-LS3C20-2",
+  "mit_nummer": true,
+  "frage": "Welches Zubehör zu Artikel E-LS3C20-2 ist ab Lager lieferbar?",
+  "antwort": [
+   "E-PS312"
+  ],
+  "noetig": [
+   "E-HS11",
+   "E-LS3C20-2",
+   "E-PS312"
+  ]
+ },
+ {
+  "id": "T4-18",
+  "typ": "T4",
+  "artikel": "N-LS3C06",
+  "mit_nummer": false,
+  "frage": "Welches Zubehör zu dem Artikel „MCB C 6A 3-pol 6kA“ von Nordkap ist ab Lager lieferbar?",
+  "antwort": [
+   "N-HS11"
+  ],
+  "noetig": [
+   "N-HS11",
+   "N-LS3C06",
+   "N-PS312"
+  ]
+ },
+ {
+  "id": "T4-19",
+  "typ": "T4",
+  "artikel": "N-LS3B32",
+  "mit_nummer": true,
+  "frage": "Welches Zubehör zu Artikel N-LS3B32 ist ab Lager lieferbar?",
+  "antwort": [
+   "N-HS11"
+  ],
+  "noetig": [
+   "N-HS11",
+   "N-LS3B32",
+   "N-PS312"
+  ]
+ },
+ {
+  "id": "T4-20",
+  "typ": "T4",
+  "artikel": "E-FI425030-2",
+  "mit_nummer": false,
+  "frage": "Welches Zubehör zu dem Artikel „Fehlerstromschutzschalter 25/0,03 A 4P Typ A, Generation 2“ von Elmeka ist ab Lager lieferbar?",
+  "antwort": [],
+  "noetig": [
+   "E-FI425030-2",
+   "E-HS11"
+  ]
+ },
+ {
+  "id": "T4-21",
+  "typ": "T4",
+  "artikel": "E-LS3C13",
+  "mit_nummer": true,
+  "frage": "Welches Zubehör zu Artikel E-LS3C13 ist ab Lager lieferbar?",
+  "antwort": [
+   "E-PS312"
+  ],
+  "noetig": [
+   "E-HS11",
+   "E-LS3C13",
+   "E-PS312"
+  ]
+ },
+ {
+  "id": "T4-22",
+  "typ": "T4",
+  "artikel": "E-LS3B32-2",
+  "mit_nummer": false,
+  "frage": "Welches Zubehör zu dem Artikel „Sicherungsautomat 32 A, Charakteristik B, 3P, Generation 2“ von Elmeka ist ab Lager lieferbar?",
+  "antwort": [
+   "E-PS312"
+  ],
+  "noetig": [
+   "E-HS11",
+   "E-LS3B32-2",
+   "E-PS312"
+  ]
+ },
+ {
+  "id": "T4-23",
+  "typ": "T4",
+  "artikel": "E-LS3C32",
+  "mit_nummer": true,
+  "frage": "Welches Zubehör zu Artikel E-LS3C32 ist ab Lager lieferbar?",
+  "antwort": [
+   "E-PS312"
+  ],
+  "noetig": [
+   "E-HS11",
+   "E-LS3C32",
+   "E-PS312"
+  ]
+ },
+ {
+  "id": "T4-24",
+  "typ": "T4",
+  "artikel": "V-LS1B25",
+  "mit_nummer": false,
+  "frage": "Welches Zubehör zu dem Artikel „Leitungsschutzschalter B25, 1-polig, 6 kA“ von Voltaris ist ab Lager lieferbar?",
+  "antwort": [
+   "V-HS11"
+  ],
+  "noetig": [
+   "V-HS11",
+   "V-LS1B25",
+   "V-PS112"
+  ]
+ },
+ {
+  "id": "T4-25",
+  "typ": "T4",
+  "artikel": "V-LS3C32-2",
+  "mit_nummer": true,
+  "frage": "Welches Zubehör zu Artikel V-LS3C32-2 ist ab Lager lieferbar?",
+  "antwort": [
+   "V-HS11",
+   "V-PS312"
+  ],
+  "noetig": [
+   "V-HS11",
+   "V-LS3C32-2",
+   "V-PS312"
+  ]
+ },
+ {
+  "id": "T4-26",
+  "typ": "T4",
+  "artikel": "N-LP3030-65",
+  "mit_nummer": false,
+  "frage": "Welches Zubehör zu dem Artikel „Panel LED 30x30 cm 18W 6500K“ von Nordkap ist ab Lager lieferbar?",
+  "antwort": [
+   "N-LP-AR3030",
+   "N-LP-SEIL",
+   "N-LP-TR18"
+  ],
+  "noetig": [
+   "N-LP-AR3030",
+   "N-LP-SEIL",
+   "N-LP-TR18",
+   "N-LP3030-65"
+  ]
+ },
+ {
+  "id": "T4-27",
+  "typ": "T4",
+  "artikel": "N-KK60110W",
+  "mit_nummer": true,
+  "frage": "Welches Zubehör zu Artikel N-KK60110W ist ab Lager lieferbar?",
+  "antwort": [
+   "N-KK60110W-AE",
+   "N-KK60110W-ES"
+  ],
+  "noetig": [
+   "N-KK60110W",
+   "N-KK60110W-AE",
+   "N-KK60110W-ES",
+   "N-KK60110W-IE"
+  ]
+ },
+ {
+  "id": "T4-28",
+  "typ": "T4",
+  "artikel": "N-KK3030W",
+  "mit_nummer": false,
+  "frage": "Welches Zubehör zu dem Artikel „Trunking 30x30 2m weiß“ von Nordkap ist ab Lager lieferbar?",
+  "antwort": [
+   "N-KK3030W-AE",
+   "N-KK3030W-ES",
+   "N-KK3030W-IE"
+  ],
+  "noetig": [
+   "N-KK3030W",
+   "N-KK3030W-AE",
+   "N-KK3030W-ES",
+   "N-KK3030W-IE"
+  ]
+ },
+ {
+  "id": "T4-29",
+  "typ": "T4",
+  "artikel": "E-PU-SSAN",
+  "mit_nummer": true,
+  "frage": "Welches Zubehör zu Artikel E-PU-SSAN ist ab Lager lieferbar?",
+  "antwort": [
+   "E-PU-R2AN"
+  ],
+  "noetig": [
+   "E-PU-R1AN",
+   "E-PU-R2AN",
+   "E-PU-R3AN",
+   "E-PU-SSAN"
+  ]
+ },
+ {
+  "id": "T4-30",
+  "typ": "T4",
+  "artikel": "E-PU-TARW",
+  "mit_nummer": false,
+  "frage": "Welches Zubehör zu dem Artikel „Taster Schließer UP, Serie Pura, reinweiß“ von Elmeka ist ab Lager lieferbar?",
+  "antwort": [
+   "E-PU-R2RW",
+   "E-PU-R3RW"
+  ],
+  "noetig": [
+   "E-PU-R1RW",
+   "E-PU-R2RW",
+   "E-PU-R3RW",
+   "E-PU-TARW"
+  ]
+ },
+ {
+  "id": "T5-01",
+  "typ": "T5",
+  "artikel": "E-LS1B06",
+  "mit_nummer": true,
+  "frage": "Artikel E-LS1B06 ist abgekündigt. Welche Ersatzartikel seines Nachfolgers sind ab Lager lieferbar?",
+  "antwort": [],
+  "noetig": [
+   "E-LS1B06",
+   "E-LS1B06-2",
+   "N-LS1B06",
+   "V-LS1B06-2"
+  ]
+ },
+ {
+  "id": "T5-02",
+  "typ": "T5",
+  "artikel": "E-LS1C13",
+  "mit_nummer": false,
+  "frage": "Der Artikel „Sicherungsautomat 13 A, Charakteristik C, 1P“ von Elmeka ist abgekündigt. Welche Ersatzartikel seines Nachfolgers sind ab Lager lieferbar?",
+  "antwort": [
+   "N-LS1C13-2",
+   "V-LS1C13"
+  ],
+  "noetig": [
+   "E-LS1C13",
+   "E-LS1C13-2",
+   "N-LS1C13-2",
+   "V-LS1C13"
+  ]
+ },
+ {
+  "id": "T5-03",
+  "typ": "T5",
+  "artikel": "E-FI463300",
+  "mit_nummer": true,
+  "frage": "Artikel E-FI463300 ist abgekündigt. Welche Ersatzartikel seines Nachfolgers sind ab Lager lieferbar?",
+  "antwort": [
+   "V-FI463300-2"
+  ],
+  "noetig": [
+   "E-FI463300",
+   "E-FI463300-2",
+   "N-FI463300",
+   "V-FI463300-2"
+  ]
+ },
+ {
+  "id": "T5-04",
+  "typ": "T5",
+  "artikel": "V-LS3C16",
+  "mit_nummer": false,
+  "frage": "Der Artikel „Leitungsschutzschalter C16, 3-polig, 6 kA“ von Voltaris ist abgekündigt. Welche Ersatzartikel seines Nachfolgers sind ab Lager lieferbar?",
+  "antwort": [
+   "E-LS3C16-2",
+   "N-LS3C16"
+  ],
+  "noetig": [
+   "E-LS3C16-2",
+   "N-LS3C16",
+   "V-LS3C16",
+   "V-LS3C16-2"
+  ]
+ },
+ {
+  "id": "T5-05",
+  "typ": "T5",
+  "artikel": "N-FI425300",
+  "mit_nummer": true,
+  "frage": "Artikel N-FI425300 ist abgekündigt. Welche Ersatzartikel seines Nachfolgers sind ab Lager lieferbar?",
+  "antwort": [
+   "E-FI425300"
+  ],
+  "noetig": [
+   "E-FI425300",
+   "N-FI425300",
+   "N-FI425300-2",
+   "V-FI425300"
+  ]
+ },
+ {
+  "id": "T5-06",
+  "typ": "T5",
+  "artikel": "V-FI263300",
+  "mit_nummer": false,
+  "frage": "Der Artikel „FI-Schutzschalter 63 A, 300 mA, 2-polig, Typ A“ von Voltaris ist abgekündigt. Welche Ersatzartikel seines Nachfolgers sind ab Lager lieferbar?",
+  "antwort": [
+   "E-FI263300",
+   "N-FI263300"
+  ],
+  "noetig": [
+   "E-FI263300",
+   "N-FI263300",
+   "V-FI263300",
+   "V-FI263300-2"
+  ]
+ },
+ {
+  "id": "T5-07",
+  "typ": "T5",
+  "artikel": "N-LS1C20",
+  "mit_nummer": true,
+  "frage": "Artikel N-LS1C20 ist abgekündigt. Welche Ersatzartikel seines Nachfolgers sind ab Lager lieferbar?",
+  "antwort": [
+   "E-LS1C20",
+   "V-LS1C20"
+  ],
+  "noetig": [
+   "E-LS1C20",
+   "N-LS1C20",
+   "N-LS1C20-2",
+   "V-LS1C20"
+  ]
+ },
+ {
+  "id": "T5-08",
+  "typ": "T5",
+  "artikel": "E-LS1C16",
+  "mit_nummer": false,
+  "frage": "Der Artikel „Sicherungsautomat 16 A, Charakteristik C, 1P“ von Elmeka ist abgekündigt. Welche Ersatzartikel seines Nachfolgers sind ab Lager lieferbar?",
+  "antwort": [
+   "N-LS1C16-2"
+  ],
+  "noetig": [
+   "E-LS1C16",
+   "E-LS1C16-2",
+   "N-LS1C16-2",
+   "V-LS1C16"
+  ]
+ },
+ {
+  "id": "T5-09",
+  "typ": "T5",
+  "artikel": "N-LS1C16",
+  "mit_nummer": true,
+  "frage": "Artikel N-LS1C16 ist abgekündigt. Welche Ersatzartikel seines Nachfolgers sind ab Lager lieferbar?",
+  "antwort": [
+   "E-LS1C16-2"
+  ],
+  "noetig": [
+   "E-LS1C16-2",
+   "N-LS1C16",
+   "N-LS1C16-2",
+   "V-LS1C16"
+  ]
+ },
+ {
+  "id": "T5-10",
+  "typ": "T5",
+  "artikel": "E-FI240030",
+  "mit_nummer": false,
+  "frage": "Der Artikel „Fehlerstromschutzschalter 40/0,03 A 2P Typ A“ von Elmeka ist abgekündigt. Welche Ersatzartikel seines Nachfolgers sind ab Lager lieferbar?",
+  "antwort": [
+   "N-FI240030"
+  ],
+  "noetig": [
+   "E-FI240030",
+   "E-FI240030-2",
+   "N-FI240030",
+   "V-FI240030-2"
+  ]
+ },
+ {
+  "id": "T5-11",
+  "typ": "T5",
+  "artikel": "E-LS3C20",
+  "mit_nummer": true,
+  "frage": "Artikel E-LS3C20 ist abgekündigt. Welche Ersatzartikel seines Nachfolgers sind ab Lager lieferbar?",
+  "antwort": [
+   "N-LS3C20",
+   "V-LS3C20-2"
+  ],
+  "noetig": [
+   "E-LS3C20",
+   "E-LS3C20-2",
+   "N-LS3C20",
+   "V-LS3C20-2"
+  ]
+ },
+ {
+  "id": "T5-12",
+  "typ": "T5",
+  "artikel": "N-LS1C10",
+  "mit_nummer": false,
+  "frage": "Der Artikel „MCB C 10A 1-pol 6kA“ von Nordkap ist abgekündigt. Welche Ersatzartikel seines Nachfolgers sind ab Lager lieferbar?",
+  "antwort": [],
+  "noetig": [
+   "E-LS1C10",
+   "N-LS1C10",
+   "N-LS1C10-2",
+   "V-LS1C10"
+  ]
+ },
+ {
+  "id": "T5-13",
+  "typ": "T5",
+  "artikel": "V-FI240300",
+  "mit_nummer": true,
+  "frage": "Artikel V-FI240300 ist abgekündigt. Welche Ersatzartikel seines Nachfolgers sind ab Lager lieferbar?",
+  "antwort": [
+   "N-FI240300"
+  ],
+  "noetig": [
+   "E-FI240300",
+   "N-FI240300",
+   "V-FI240300",
+   "V-FI240300-2"
+  ]
+ },
+ {
+  "id": "T5-14",
+  "typ": "T5",
+  "artikel": "V-LS3C32",
+  "mit_nummer": false,
+  "frage": "Der Artikel „Leitungsschutzschalter C32, 3-polig, 6 kA“ von Voltaris ist abgekündigt. Welche Ersatzartikel seines Nachfolgers sind ab Lager lieferbar?",
+  "antwort": [
+   "E-LS3C32",
+   "N-LS3C32"
+  ],
+  "noetig": [
+   "E-LS3C32",
+   "N-LS3C32",
+   "V-LS3C32",
+   "V-LS3C32-2"
+  ]
+ },
+ {
+  "id": "T5-15",
+  "typ": "T5",
+  "artikel": "E-LS3B32",
+  "mit_nummer": true,
+  "frage": "Artikel E-LS3B32 ist abgekündigt. Welche Ersatzartikel seines Nachfolgers sind ab Lager lieferbar?",
+  "antwort": [
+   "N-LS3B32",
+   "V-LS3B32"
+  ],
+  "noetig": [
+   "E-LS3B32",
+   "E-LS3B32-2",
+   "N-LS3B32",
+   "V-LS3B32"
+  ]
+ },
+ {
+  "id": "T5-16",
+  "typ": "T5",
+  "artikel": "E-LS3C16",
+  "mit_nummer": false,
+  "frage": "Der Artikel „Sicherungsautomat 16 A, Charakteristik C, 3P“ von Elmeka ist abgekündigt. Welche Ersatzartikel seines Nachfolgers sind ab Lager lieferbar?",
+  "antwort": [
+   "N-LS3C16",
+   "V-LS3C16-2"
+  ],
+  "noetig": [
+   "E-LS3C16",
+   "E-LS3C16-2",
+   "N-LS3C16",
+   "V-LS3C16-2"
+  ]
+ },
+ {
+  "id": "T5-17",
+  "typ": "T5",
+  "artikel": "E-LS3B06",
+  "mit_nummer": true,
+  "frage": "Artikel E-LS3B06 ist abgekündigt. Welche Ersatzartikel seines Nachfolgers sind ab Lager lieferbar?",
+  "antwort": [
+   "N-LS3B06",
+   "V-LS3B06-2"
+  ],
+  "noetig": [
+   "E-LS3B06",
+   "E-LS3B06-2",
+   "N-LS3B06",
+   "V-LS3B06-2"
+  ]
+ },
+ {
+  "id": "T5-18",
+  "typ": "T5",
+  "artikel": "V-LP3030-65",
+  "mit_nummer": false,
+  "frage": "Der Artikel „LED-Panel 30x30 cm, 18 W, 6500 K“ von Voltaris ist abgekündigt. Welche Ersatzartikel seines Nachfolgers sind ab Lager lieferbar?",
+  "antwort": [
+   "E-LP3030-65",
+   "N-LP3030-65"
+  ],
+  "noetig": [
+   "E-LP3030-65",
+   "N-LP3030-65",
+   "V-LP3030-65",
+   "V-LP3030-65-2"
+  ]
+ },
+ {
+  "id": "T5-19",
+  "typ": "T5",
+  "artikel": "V-LS3C20",
+  "mit_nummer": true,
+  "frage": "Artikel V-LS3C20 ist abgekündigt. Welche Ersatzartikel seines Nachfolgers sind ab Lager lieferbar?",
+  "antwort": [
+   "E-LS3C20-2",
+   "N-LS3C20"
+  ],
+  "noetig": [
+   "E-LS3C20-2",
+   "N-LS3C20",
+   "V-LS3C20",
+   "V-LS3C20-2"
+  ]
+ },
+ {
+  "id": "T5-20",
+  "typ": "T5",
+  "artikel": "N-LS3B10",
+  "mit_nummer": false,
+  "frage": "Der Artikel „MCB B 10A 3-pol 6kA“ von Nordkap ist abgekündigt. Welche Ersatzartikel seines Nachfolgers sind ab Lager lieferbar?",
+  "antwort": [
+   "E-LS3B10",
+   "V-LS3B10-2"
+  ],
+  "noetig": [
+   "E-LS3B10",
+   "N-LS3B10",
+   "N-LS3B10-2",
+   "V-LS3B10-2"
+  ]
+ },
+ {
+  "id": "T5-21",
+  "typ": "T5",
+  "artikel": "N-LS3B25",
+  "mit_nummer": true,
+  "frage": "Artikel N-LS3B25 ist abgekündigt. Welche Ersatzartikel seines Nachfolgers sind ab Lager lieferbar?",
+  "antwort": [
+   "E-LS3B25",
+   "V-LS3B25"
+  ],
+  "noetig": [
+   "E-LS3B25",
+   "N-LS3B25",
+   "N-LS3B25-2",
+   "V-LS3B25"
+  ]
+ },
+ {
+  "id": "T5-22",
+  "typ": "T5",
+  "artikel": "N-FI425030",
+  "mit_nummer": false,
+  "frage": "Der Artikel „RCCB 4-pol 25A 30mA A“ von Nordkap ist abgekündigt. Welche Ersatzartikel seines Nachfolgers sind ab Lager lieferbar?",
+  "antwort": [
+   "V-FI425030"
+  ],
+  "noetig": [
+   "E-FI425030-2",
+   "N-FI425030",
+   "N-FI425030-2",
+   "V-FI425030"
+  ]
+ },
+ {
+  "id": "T5-23",
+  "typ": "T5",
+  "artikel": "N-LS1C13",
+  "mit_nummer": true,
+  "frage": "Artikel N-LS1C13 ist abgekündigt. Welche Ersatzartikel seines Nachfolgers sind ab Lager lieferbar?",
+  "antwort": [
+   "E-LS1C13-2",
+   "V-LS1C13"
+  ],
+  "noetig": [
+   "E-LS1C13-2",
+   "N-LS1C13",
+   "N-LS1C13-2",
+   "V-LS1C13"
+  ]
+ },
+ {
+  "id": "T5-24",
+  "typ": "T5",
+  "artikel": "V-LS1B16",
+  "mit_nummer": false,
+  "frage": "Der Artikel „Leitungsschutzschalter B16, 1-polig, 6 kA“ von Voltaris ist abgekündigt. Welche Ersatzartikel seines Nachfolgers sind ab Lager lieferbar?",
+  "antwort": [
+   "E-LS1B16"
+  ],
+  "noetig": [
+   "E-LS1B16",
+   "N-LS1B16",
+   "V-LS1B16",
+   "V-LS1B16-2"
+  ]
+ },
+ {
+  "id": "T5-25",
+  "typ": "T5",
+  "artikel": "E-LP3012-40",
+  "mit_nummer": true,
+  "frage": "Artikel E-LP3012-40 ist abgekündigt. Welche Ersatzartikel seines Nachfolgers sind ab Lager lieferbar?",
+  "antwort": [
+   "N-LP3012-40-2",
+   "V-LP3012-40"
+  ],
+  "noetig": [
+   "E-LP3012-40",
+   "E-LP3012-40-2",
+   "N-LP3012-40-2",
+   "V-LP3012-40"
+  ]
+ },
+ {
+  "id": "T5-26",
+  "typ": "T5",
+  "artikel": "V-LP3012-65",
+  "mit_nummer": false,
+  "frage": "Der Artikel „LED-Panel 30x120 cm, 40 W, 6500 K“ von Voltaris ist abgekündigt. Welche Ersatzartikel seines Nachfolgers sind ab Lager lieferbar?",
+  "antwort": [
+   "E-LP3012-65",
+   "N-LP3012-65"
+  ],
+  "noetig": [
+   "E-LP3012-65",
+   "N-LP3012-65",
+   "V-LP3012-65",
+   "V-LP3012-65-2"
+  ]
+ },
+ {
+  "id": "T5-27",
+  "typ": "T5",
+  "artikel": "N-LS3C25",
+  "mit_nummer": true,
+  "frage": "Artikel N-LS3C25 ist abgekündigt. Welche Ersatzartikel seines Nachfolgers sind ab Lager lieferbar?",
+  "antwort": [
+   "E-LS3C25-2"
+  ],
+  "noetig": [
+   "E-LS3C25-2",
+   "N-LS3C25",
+   "N-LS3C25-2",
+   "V-LS3C25"
+  ]
+ },
+ {
+  "id": "T5-28",
+  "typ": "T5",
+  "artikel": "V-LS3B10",
+  "mit_nummer": false,
+  "frage": "Der Artikel „Leitungsschutzschalter B10, 3-polig, 6 kA“ von Voltaris ist abgekündigt. Welche Ersatzartikel seines Nachfolgers sind ab Lager lieferbar?",
+  "antwort": [
+   "E-LS3B10",
+   "N-LS3B10-2"
+  ],
+  "noetig": [
+   "E-LS3B10",
+   "N-LS3B10-2",
+   "V-LS3B10",
+   "V-LS3B10-2"
+  ]
+ },
+ {
+  "id": "T5-29",
+  "typ": "T5",
+  "artikel": "E-LS3C25",
+  "mit_nummer": true,
+  "frage": "Artikel E-LS3C25 ist abgekündigt. Welche Ersatzartikel seines Nachfolgers sind ab Lager lieferbar?",
+  "antwort": [],
+  "noetig": [
+   "E-LS3C25",
+   "E-LS3C25-2",
+   "N-LS3C25-2",
+   "V-LS3C25"
+  ]
+ },
+ {
+  "id": "T5-30",
+  "typ": "T5",
+  "artikel": "V-LS3B06",
+  "mit_nummer": false,
+  "frage": "Der Artikel „Leitungsschutzschalter B6, 3-polig, 6 kA“ von Voltaris ist abgekündigt. Welche Ersatzartikel seines Nachfolgers sind ab Lager lieferbar?",
+  "antwort": [
+   "E-LS3B06-2",
+   "N-LS3B06"
+  ],
+  "noetig": [
+   "E-LS3B06-2",
+   "N-LS3B06",
+   "V-LS3B06",
+   "V-LS3B06-2"
+  ]
+ }
+]

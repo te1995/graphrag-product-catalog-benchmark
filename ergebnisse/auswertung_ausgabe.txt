@@ -1,0 +1,102 @@
+
+=== a_opus55 (claude-opus-5-5), 1200 Antworten
+Antwort richtig (von 30), in Klammern: Kontext vollstaendig
+  T1     V8  30 ( 30)/30  V20  30 ( 30)/30  V8r  30 ( 30)/30  V20r  30 ( 30)/30  G1  30 ( 30)/30  G2  30 ( 30)/30  G2o  30 ( 30)/30  A  30 ( 30)/30
+  T2     V8   8 (  8)/30  V20  13 ( 13)/30  V8r  16 ( 16)/30  V20r  19 ( 19)/30  G1  19 ( 19)/30  G2  30 ( 30)/30  G2o  30 ( 30)/30  A  30 ( 30)/30
+  T3     V8   6 (  6)/30  V20  13 ( 13)/30  V8r  16 ( 16)/30  V20r  16 ( 16)/30  G1  18 ( 18)/30  G2  30 ( 30)/30  G2o  30 ( 30)/30  A  30 ( 30)/30
+  T4     V8   1 (  1)/30  V20   4 (  4)/30  V8r   1 (  1)/30  V20r   3 (  3)/30  G1  15 ( 15)/30  G2  29 ( 29)/30  G2o  29 ( 29)/30  A  30 ( 30)/30
+  T5     V8   0 (  0)/30  V20   8 (  8)/30  V8r  15 ( 15)/30  V20r  16 ( 16)/30  G1  20 ( 20)/30  G2  30 ( 30)/30  G2o  30 ( 30)/30  A  30 ( 30)/30
+  T2-T5  V8  15 ( 15)/120  V20  38 ( 38)/120  V8r  48 ( 48)/120  V20r  54 ( 54)/120  G1  72 ( 72)/120  G2 119 (119)/120  G2o 119 (119)/120  A 120 (120)/120
+  alle   V8  45 ( 45)/150  V20  68 ( 68)/150  V8r  78 ( 78)/150  V20r  84 ( 84)/150  G1 102 (102)/150  G2 149 (149)/150  G2o 149 (149)/150  A 150 (150)/150
+Urteile ueber die Fragen T2 bis T5 (120 je Weg):
+  V8   richtig  15 | falsch   0 | Enthaltung 105 | unlesbar  0 | Kontext vollst.  15, davon richtig  15 | Kontext unvollst.: falsch   0, Enthaltung 105 | ø 1932 Tokens, 0.00 s
+  V20  richtig  38 | falsch   0 | Enthaltung  82 | unlesbar  0 | Kontext vollst.  38, davon richtig  38 | Kontext unvollst.: falsch   0, Enthaltung  82 | ø 4183 Tokens, 0.00 s
+  V8r  richtig  48 | falsch   0 | Enthaltung  72 | unlesbar  0 | Kontext vollst.  48, davon richtig  48 | Kontext unvollst.: falsch   0, Enthaltung  72 | ø 1919 Tokens, 0.00 s
+  V20r richtig  54 | falsch   0 | Enthaltung  66 | unlesbar  0 | Kontext vollst.  54, davon richtig  54 | Kontext unvollst.: falsch   0, Enthaltung  66 | ø 4200 Tokens, 0.00 s
+  G1   richtig  72 | falsch   0 | Enthaltung  48 | unlesbar  0 | Kontext vollst.  72, davon richtig  72 | Kontext unvollst.: falsch   0, Enthaltung  48 | ø 1841 Tokens, 0.00 s
+  G2   richtig 119 | falsch   0 | Enthaltung   1 | unlesbar  0 | Kontext vollst. 119, davon richtig 119 | Kontext unvollst.: falsch   0, Enthaltung   1 | ø 3106 Tokens, 0.00 s
+  G2o  richtig 119 | falsch   0 | Enthaltung   1 | unlesbar  0 | Kontext vollst. 119, davon richtig 119 | Kontext unvollst.: falsch   0, Enthaltung   1 | ø 4475 Tokens, 0.00 s
+  A    richtig 120 | falsch   0 | Enthaltung   0 | unlesbar  0 | Kontext vollst. 120, davon richtig 120 | Kontext unvollst.: falsch   0, Enthaltung   0 | ø 431 Tokens, 0.00 s
+
+=== a_haiku55 (claude-haiku-5-5), 1200 Antworten
+Antwort richtig (von 30), in Klammern: Kontext vollstaendig
+  T1     V8  30 ( 30)/30  V20  30 ( 30)/30  V8r  30 ( 30)/30  V20r  30 ( 30)/30  G1  30 ( 30)/30  G2  30 ( 30)/30  G2o  30 ( 30)/30  A  30 ( 30)/30
+  T2     V8   8 (  8)/30  V20  13 ( 13)/30  V8r  16 ( 16)/30  V20r  19 ( 19)/30  G1  18 ( 19)/30  G2  30 ( 30)/30  G2o  30 ( 30)/30  A  30 ( 30)/30
+  T3     V8   6 (  6)/30  V20  13 ( 13)/30  V8r  16 ( 16)/30  V20r  16 ( 16)/30  G1  18 ( 18)/30  G2  30 ( 30)/30  G2o  30 ( 30)/30  A  30 ( 30)/30
+  T4     V8   1 (  1)/30  V20   4 (  4)/30  V8r   1 (  1)/30  V20r   3 (  3)/30  G1  14 ( 15)/30  G2  29 ( 29)/30  G2o  29 ( 29)/30  A  30 ( 30)/30
+  T5     V8   0 (  0)/30  V20   8 (  8)/30  V8r  15 ( 15)/30  V20r  16 ( 16)/30  G1  20 ( 20)/30  G2  30 ( 30)/30  G2o  30 ( 30)/30  A  30 ( 30)/30
+  T2-T5  V8  15 ( 15)/120  V20  38 ( 38)/120  V8r  48 ( 48)/120  V20r  54 ( 54)/120  G1  70 ( 72)/120  G2 119 (119)/120  G2o 119 (119)/120  A 120 (120)/120
+  alle   V8  45 ( 45)/150  V20  68 ( 68)/150  V8r  78 ( 78)/150  V20r  84 ( 84)/150  G1 100 (102)/150  G2 149 (149)/150  G2o 149 (149)/150  A 150 (150)/150
+Urteile ueber die Fragen T2 bis T5 (120 je Weg):
+  V8   richtig  15 | falsch   0 | Enthaltung 105 | unlesbar  0 | Kontext vollst.  15, davon richtig  15 | Kontext unvollst.: falsch   0, Enthaltung 105 | ø 1932 Tokens, 0.00 s
+  V20  richtig  38 | falsch   0 | Enthaltung  82 | unlesbar  0 | Kontext vollst.  38, davon richtig  38 | Kontext unvollst.: falsch   0, Enthaltung  82 | ø 4183 Tokens, 0.00 s
+  V8r  richtig  48 | falsch   0 | Enthaltung  72 | unlesbar  0 | Kontext vollst.  48, davon richtig  48 | Kontext unvollst.: falsch   0, Enthaltung  72 | ø 1919 Tokens, 0.00 s
+  V20r richtig  54 | falsch   0 | Enthaltung  66 | unlesbar  0 | Kontext vollst.  54, davon richtig  54 | Kontext unvollst.: falsch   0, Enthaltung  66 | ø 4200 Tokens, 0.00 s
+  G1   richtig  70 | falsch   0 | Enthaltung  50 | unlesbar  0 | Kontext vollst.  72, davon richtig  70 | Kontext unvollst.: falsch   0, Enthaltung  48 | ø 1841 Tokens, 0.00 s
+  G2   richtig 119 | falsch   0 | Enthaltung   1 | unlesbar  0 | Kontext vollst. 119, davon richtig 119 | Kontext unvollst.: falsch   0, Enthaltung   1 | ø 3106 Tokens, 0.00 s
+  G2o  richtig 119 | falsch   0 | Enthaltung   1 | unlesbar  0 | Kontext vollst. 119, davon richtig 119 | Kontext unvollst.: falsch   0, Enthaltung   1 | ø 4475 Tokens, 0.00 s
+  A    richtig 120 | falsch   0 | Enthaltung   0 | unlesbar  0 | Kontext vollst. 120, davon richtig 120 | Kontext unvollst.: falsch   0, Enthaltung   0 | ø 431 Tokens, 0.00 s
+
+=== a_27bd (Qwen3.8-27B-UD-IQ3_S), 900 Antworten
+Antwort richtig (von 30), in Klammern: Kontext vollstaendig
+  T1     V8  30 ( 30)/30  V20  30 ( 30)/30  G1  30 ( 30)/30  G2  30 ( 30)/30  G2o  30 ( 30)/30  A  30 ( 30)/30
+  T2     V8   8 (  8)/30  V20  13 ( 13)/30  G1  19 ( 19)/30  G2  30 ( 30)/30  G2o  30 ( 30)/30  A  30 ( 30)/30
+  T3     V8   6 (  6)/30  V20  13 ( 13)/30  G1  18 ( 18)/30  G2  29 ( 30)/30  G2o  30 ( 30)/30  A  30 ( 30)/30
+  T4     V8   1 (  1)/30  V20   4 (  4)/30  G1  15 ( 15)/30  G2  29 ( 29)/30  G2o  29 ( 29)/30  A  30 ( 30)/30
+  T5     V8   0 (  0)/30  V20   9 (  8)/30  G1  20 ( 20)/30  G2  30 ( 30)/30  G2o  30 ( 30)/30  A  30 ( 30)/30
+  T2-T5  V8  15 ( 15)/120  V20  39 ( 38)/120  G1  72 ( 72)/120  G2 118 (119)/120  G2o 119 (119)/120  A 120 (120)/120
+  alle   V8  45 ( 45)/150  V20  69 ( 68)/150  G1 102 (102)/150  G2 148 (149)/150  G2o 149 (149)/150  A 150 (150)/150
+Urteile ueber die Fragen T2 bis T5 (120 je Weg):
+  V8   richtig  15 | falsch   0 | Enthaltung 105 | unlesbar  0 | Kontext vollst.  15, davon richtig  15 | Kontext unvollst.: falsch   0, Enthaltung 105 | ø 1229 Tokens, 8.84 s
+  V20  richtig  39 | falsch   1 | Enthaltung  80 | unlesbar  0 | Kontext vollst.  38, davon richtig  38 | Kontext unvollst.: falsch   1, Enthaltung  80 | ø 2655 Tokens, 11.81 s
+  G1   richtig  72 | falsch   0 | Enthaltung  48 | unlesbar  0 | Kontext vollst.  72, davon richtig  72 | Kontext unvollst.: falsch   0, Enthaltung  48 | ø 1151 Tokens, 8.73 s
+  G2   richtig 118 | falsch   1 | Enthaltung   1 | unlesbar  0 | Kontext vollst. 119, davon richtig 118 | Kontext unvollst.: falsch   0, Enthaltung   1 | ø 1887 Tokens, 6.97 s
+  G2o  richtig 119 | falsch   0 | Enthaltung   1 | unlesbar  0 | Kontext vollst. 119, davon richtig 119 | Kontext unvollst.: falsch   0, Enthaltung   1 | ø 2735 Tokens, 7.51 s
+  A    richtig 120 | falsch   0 | Enthaltung   0 | unlesbar  0 | Kontext vollst. 120, davon richtig 120 | Kontext unvollst.: falsch   0, Enthaltung   0 | ø 267 Tokens, 5.64 s
+
+=== a_9b (Qwen/Qwen3.5-9B), 1200 Antworten
+Antwort richtig (von 30), in Klammern: Kontext vollstaendig
+  T1     V8  30 ( 30)/30  V20  30 ( 30)/30  V8r  30 ( 30)/30  V20r  30 ( 30)/30  G1  30 ( 30)/30  G2  30 ( 30)/30  G2o  30 ( 30)/30  A  30 ( 30)/30
+  T2     V8  15 (  8)/30  V20  12 ( 13)/30  V8r  14 ( 16)/30  V20r  14 ( 19)/30  G1  16 ( 19)/30  G2  17 ( 30)/30  G2o  23 ( 30)/30  A  18 ( 30)/30
+  T3     V8   5 (  6)/30  V20   3 ( 13)/30  V8r   9 ( 16)/30  V20r   7 ( 16)/30  G1  13 ( 18)/30  G2   8 ( 30)/30  G2o  10 ( 30)/30  A  30 ( 30)/30
+  T4     V8  10 (  1)/30  V20   9 (  4)/30  V8r   9 (  1)/30  V20r  10 (  3)/30  G1  11 ( 15)/30  G2  13 ( 29)/30  G2o  26 ( 29)/30  A  30 ( 30)/30
+  T5     V8   0 (  0)/30  V20   4 (  8)/30  V8r   6 ( 15)/30  V20r   7 ( 16)/30  G1   5 ( 20)/30  G2   6 ( 30)/30  G2o  26 ( 30)/30  A  17 ( 30)/30
+  T2-T5  V8  30 ( 15)/120  V20  28 ( 38)/120  V8r  38 ( 48)/120  V20r  38 ( 54)/120  G1  45 ( 72)/120  G2  44 (119)/120  G2o  85 (119)/120  A  95 (120)/120
+  alle   V8  60 ( 45)/150  V20  58 ( 68)/150  V8r  68 ( 78)/150  V20r  68 ( 84)/150  G1  75 (102)/150  G2  74 (149)/150  G2o 115 (149)/150  A 125 (150)/150
+Urteile ueber die Fragen T2 bis T5 (120 je Weg):
+  V8   richtig  30 | falsch  90 | Enthaltung   0 | unlesbar  0 | Kontext vollst.  15, davon richtig   7 | Kontext unvollst.: falsch  82, Enthaltung   0 | ø 1189 Tokens, 0.62 s
+  V20  richtig  28 | falsch  92 | Enthaltung   0 | unlesbar  0 | Kontext vollst.  38, davon richtig  11 | Kontext unvollst.: falsch  65, Enthaltung   0 | ø 2615 Tokens, 0.97 s
+  V8r  richtig  38 | falsch  82 | Enthaltung   0 | unlesbar  0 | Kontext vollst.  48, davon richtig  24 | Kontext unvollst.: falsch  58, Enthaltung   0 | ø 1179 Tokens, 0.68 s
+  V20r richtig  38 | falsch  82 | Enthaltung   0 | unlesbar  0 | Kontext vollst.  54, davon richtig  22 | Kontext unvollst.: falsch  50, Enthaltung   0 | ø 2632 Tokens, 1.03 s
+  G1   richtig  45 | falsch  75 | Enthaltung   0 | unlesbar  0 | Kontext vollst.  72, davon richtig  29 | Kontext unvollst.: falsch  32, Enthaltung   0 | ø 1111 Tokens, 0.61 s
+  G2   richtig  44 | falsch  76 | Enthaltung   0 | unlesbar  0 | Kontext vollst. 119, davon richtig  43 | Kontext unvollst.: falsch   0, Enthaltung   0 | ø 1847 Tokens, 0.79 s
+  G2o  richtig  85 | falsch  35 | Enthaltung   0 | unlesbar  0 | Kontext vollst. 119, davon richtig  84 | Kontext unvollst.: falsch   0, Enthaltung   0 | ø 2695 Tokens, 0.95 s
+  A    richtig  95 | falsch  25 | Enthaltung   0 | unlesbar  0 | Kontext vollst. 120, davon richtig  95 | Kontext unvollst.: falsch   0, Enthaltung   0 | ø 227 Tokens, 0.76 s
+
+=== a_4b (Qwen/Qwen3.5-4B), 1200 Antworten
+Antwort richtig (von 30), in Klammern: Kontext vollstaendig
+  T1     V8  30 ( 30)/30  V20  30 ( 30)/30  V8r  30 ( 30)/30  V20r  30 ( 30)/30  G1  30 ( 30)/30  G2  30 ( 30)/30  G2o  30 ( 30)/30  A  30 ( 30)/30
+  T2     V8   8 (  8)/30  V20   9 ( 13)/30  V8r  12 ( 16)/30  V20r   9 ( 19)/30  G1  11 ( 19)/30  G2  11 ( 30)/30  G2o  16 ( 30)/30  A  23 ( 30)/30
+  T3     V8   3 (  6)/30  V20   4 ( 13)/30  V8r   7 ( 16)/30  V20r   4 ( 16)/30  G1  10 ( 18)/30  G2   8 ( 30)/30  G2o  10 ( 30)/30  A  30 ( 30)/30
+  T4     V8   8 (  1)/30  V20   7 (  4)/30  V8r   9 (  1)/30  V20r   8 (  3)/30  G1   8 ( 15)/30  G2   8 ( 29)/30  G2o  24 ( 29)/30  A  30 ( 30)/30
+  T5     V8   1 (  0)/30  V20   4 (  8)/30  V8r  10 ( 15)/30  V20r   7 ( 16)/30  G1   8 ( 20)/30  G2   6 ( 30)/30  G2o  25 ( 30)/30  A  30 ( 30)/30
+  T2-T5  V8  20 ( 15)/120  V20  24 ( 38)/120  V8r  38 ( 48)/120  V20r  28 ( 54)/120  G1  37 ( 72)/120  G2  33 (119)/120  G2o  75 (119)/120  A 113 (120)/120
+  alle   V8  50 ( 45)/150  V20  54 ( 68)/150  V8r  68 ( 78)/150  V20r  58 ( 84)/150  G1  67 (102)/150  G2  63 (149)/150  G2o 105 (149)/150  A 143 (150)/150
+Urteile ueber die Fragen T2 bis T5 (120 je Weg):
+  V8   richtig  20 | falsch 100 | Enthaltung   0 | unlesbar  0 | Kontext vollst.  15, davon richtig   3 | Kontext unvollst.: falsch  88, Enthaltung   0 | ø 1189 Tokens, 0.56 s
+  V20  richtig  24 | falsch  96 | Enthaltung   0 | unlesbar  0 | Kontext vollst.  38, davon richtig  12 | Kontext unvollst.: falsch  70, Enthaltung   0 | ø 2615 Tokens, 0.80 s
+  V8r  richtig  38 | falsch  82 | Enthaltung   0 | unlesbar  0 | Kontext vollst.  48, davon richtig  25 | Kontext unvollst.: falsch  59, Enthaltung   0 | ø 1179 Tokens, 0.59 s
+  V20r richtig  28 | falsch  92 | Enthaltung   0 | unlesbar  0 | Kontext vollst.  54, davon richtig  16 | Kontext unvollst.: falsch  54, Enthaltung   0 | ø 2632 Tokens, 0.83 s
+  G1   richtig  37 | falsch  83 | Enthaltung   0 | unlesbar  0 | Kontext vollst.  72, davon richtig  28 | Kontext unvollst.: falsch  39, Enthaltung   0 | ø 1111 Tokens, 0.56 s
+  G2   richtig  33 | falsch  87 | Enthaltung   0 | unlesbar  0 | Kontext vollst. 119, davon richtig  33 | Kontext unvollst.: falsch   1, Enthaltung   0 | ø 1847 Tokens, 0.67 s
+  G2o  richtig  75 | falsch  45 | Enthaltung   0 | unlesbar  0 | Kontext vollst. 119, davon richtig  74 | Kontext unvollst.: falsch   0, Enthaltung   0 | ø 2695 Tokens, 0.76 s
+  A    richtig 113 | falsch   7 | Enthaltung   0 | unlesbar  0 | Kontext vollst. 120, davon richtig 113 | Kontext unvollst.: falsch   0, Enthaltung   0 | ø 227 Tokens, 0.52 s
+
+=== Ergebnistabelle des Artikels (120 verknuepfte Fragen, T2 bis T5)
+| Weg | Alles Nötige vorgelegt | a_opus55 | a_haiku55 | a_27bd | a_9b | a_4b |
+| RAG mit Textsuche, 8 Datensätze | 15 | 15 | 15 | 15 | 30 | 20 |
+| RAG mit Textsuche, 20 Datensätze | 38 | 38 | 38 | 39 | 28 | 24 |
+| GraphRAG, ein Schritt | 72 | 72 | 70 | 72 | 45 | 37 |
+| GraphRAG, zwei Schritte | 119 | 119 | 119 | 118 | 44 | 33 |
+| GraphRAG, geordnet | 119 | 119 | 119 | 119 | 85 | 75 |
+| Funktionsaufruf (Tool Calling) | 120 | 120 | 120 | 120 | 95 | 113 |
